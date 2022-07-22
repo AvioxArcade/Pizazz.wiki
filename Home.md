@@ -34,7 +34,7 @@ effects are possible in just one line of code:
 create_pizazz(PzParticle.fire).move(x,y).burst(10).finish();
 ```
 
-## Example Usage
+## Quick Start
 
 The following example will create a new effect with two different emitters/particles. The first
 emitter will use `PzParticle.fire` and be given a default stream/burst amount of `3`. 
