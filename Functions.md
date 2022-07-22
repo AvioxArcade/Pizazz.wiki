@@ -1,10 +1,6 @@
-# Functions
-
 >:information_source:
 There is only one major function in Pizazz.
 Everything else will be done through pizazz methods
-
-## Function List
 
 ### ```create_pizazz([PzParticle.p], [emit_default])```
 ---
@@ -19,7 +15,7 @@ Optionally, you can provide the particle to be used for the first emitter (will 
 
 **Returns**: a pizazz element (struct, instance of `__pizazz_element`)
 
->### Example
+>#### Example
 >```gml
 >pz_fire = create_pizazz(PzParticle.fire, 5);
 >```
