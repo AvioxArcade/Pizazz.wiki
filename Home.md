@@ -59,3 +59,12 @@ fire = create_pizazz(PzParticle.fire).emit_factor(1)
 fire.add_emitter(PzParticle.spark).emit_factor(.5)
 fire.move(x,y).burst(12).finish();
 ```
+
+WARNING - if chaining methods together on the create_pizzaz() function, be careful with adding or getting 
+any emitters, as they will return the emitter struct instead of the pizazz struct. For exmaple, the
+following code will store the second emitter in the "fire" variable, instead of the pizazz system.
+```gml	
+//DO NOT do this. 
+//It will return the emitter element to the "fire" variable instead of the pizazz element:
+fire = create_pizazz(PzParticle.fire).add_emitter(PzParticle.spark)
+```
