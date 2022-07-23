@@ -2,6 +2,14 @@
 
 ## Quick Start
 
+There are two scripts included in **Pizazz** that you can use for doing some setup. <br>
+First is your actual particles. These are created the traditional way, and stored in an array. <br>
+To get you started, Pizazz comes "out of the box" with two particles, in `pizazz_particles`
+
+<img src="https://github.com/AvioxArcade/Pizazz/blob/main/pizzaz_particles_screenshot.png" width=400px>
+
+Add your particles in that script, using the examples as a guide.
+
 The following example will create a new effect with two different emitters/particles. The first
 emitter will use `PzParticle.fire` and be given a default stream/burst amount of `3`. 
 
