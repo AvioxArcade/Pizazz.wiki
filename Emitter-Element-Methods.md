@@ -1,0 +1,1 @@
+Use these methods when working with mutliple emitters on one pizazz element to differentiate their data from each other.
