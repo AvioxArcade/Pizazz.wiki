@@ -2,16 +2,63 @@
 
 ## Quick Start
 
-There are two scripts included in **Pizazz** that you can use for doing some setup. <br>
-First is your actual particles. These are created the traditional way, and stored in an array. <br>
-To get you started, Pizazz comes "out of the box" with two particles, in `pizazz_particles`
+### Setup
+There are two scripts included in **Pizazz** that you can use for doing some setup: 
+ - `pizazz_config.gml` - stores configuration data you can tweak to your liking
+ - `pizazz_particles.gml` - contains some optional example particles to get you started. (this script isn't required)
 
-<img src="https://github.com/AvioxArcade/Pizazz/blob/main/pizzaz_particles_screenshot.png" width=400px>
+Particles are created the traditional way, then stored using `pizazz_add_particle()`.
+Here's an example of creating and storing a typical particle (as can be seen in `pizazz_particles`):
 
-Add your particles in that script, using the examples as a guide.
+```gml
+//add fire particle
+var p = part_type_create();
+	part_type_shape(	p, pt_shape_smoke);
+	part_type_size(		p, 0.1, 0.20, -0.01, 0);
+	part_type_scale(	p, 1, 1);
+	part_type_orientation(	p, 0, 360, 0, 0, 0);
+	part_type_color3(	p, $000080, $0080ff, $00ffff);
+	part_type_alpha3(	p, 1, 1, 0.10);
+	part_type_blend(	p, 1);
+	part_type_life(		p, 40, 50);
+	part_type_speed(	p, 0.25, .4, -.01, 0);
+	part_type_direction(	p, 90, 90, 0, 0);
+	part_type_gravity(	p, 0.08, 90);
 
-The following example will create a new effect with two different emitters/particles. The first
-emitter will use `PzParticle.fire` and be given a default stream/burst amount of `3`. 
+pizazz_add_particle(p,PzParticle.fire);
+```
+
+You can reference pizazz particles using the included `PZParticle` enum found in `pizazz_config`, or use strings if preferred. <br><br>
+
+
+### Creating and Using Your First Pizazz Element
+
+Once you have some particles set up, a simple Pizazz element can be initiated and used like so:
+```gml
+//initiate
+pz_fire = pizazz_create(PzParticle.fire,3);
+
+//stream
+pz_fire.move(x,y);
+pz_fire.stream();
+
+//done with effect
+pz_fire.finish();
+```
+ - First, the above initiation code will create a pizazz element, add an emitter to it that uses `PzParticle.fire`, and set a default stream/burst amount of `3`.
+ - Later, when calling `pz_fire.move(x,y)` and `pz_fire.stream()`, it will be moved to the given location and begin streaming at the previously set default amount (`3`)
+ - Finally, calling `pz_fire.finish()`, the system will stop streaming particles, and once all particles are gone, the particle system and pizazz element will be destroyed.
+
+You can also chain Pizazz methods together to create single-use, one-line effects that will queue to destroy on their own.
+```gml
+pizazz_create(PzParticle.fire).move(x,y).burst(20).finish()
+```
+
+For additional functionality with Pizazz elements, see 
+
+### Using Multiple Emitters
+
+To create a particle system with multiple emitters, you will need to use `.add_emitter()` and its methods.
 
 The second emitter will use `PzParticle.spark` and be given a default stream/burst amount of `-10` (1/10 chance per frame).
 Then the whole sytem will then be moved to the given location and begin streaming from each emitter
