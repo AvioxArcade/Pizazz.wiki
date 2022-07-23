@@ -54,19 +54,16 @@ You can also chain Pizazz methods together to create single-use, one-line effect
 pizazz_create(PzParticle.fire).move(x,y).burst(20).finish()
 ```
 
-For additional functionality with Pizazz elements, see 
+For additional functionality with Pizazz elements, see [Pizazz Element Methods](https://github.com/AvioxArcade/Pizazz/wiki/Pizazz-Element-Methods).
 
-### Using Multiple Emitters
+## Using Multiple Emitters
 
 To create a particle system with multiple emitters, you will need to use `.add_emitter()` and its methods.
 
-The second emitter will use `PzParticle.spark` and be given a default stream/burst amount of `-10` (1/10 chance per frame).
-Then the whole sytem will then be moved to the given location and begin streaming from each emitter
-at the provided emit defaults.
 ```gml
-fire = create_pizazz(PzParticle.fire,3);
-fire.add_emitter(PzParticle.fire_spark,-10);
-fire.move(x,y).stream();
+pz_fire = create_pizazz(PzParticle.fire,3);
+pz_fire.add_emitter(PzParticle.fire_ember,-10);
+pz_fire.move(x,y).stream();
 ```
 When using multiple emitters, another option instead of using emit defaults is to set an "emit factor" 
 for each emitter.
