@@ -70,16 +70,14 @@ the third line of code will then move the emitters, burst 12 particles from the 
 emitter and 6 particles from `PzParticle.spark` emitter (because of the `.5` emit factor), then queue
 the system to be automatically destroyed after all particles are gone.
 ```gml
-fire = create_pizazz(PzParticle.fire).emit_factor(1)
-fire.add_emitter(PzParticle.spark).emit_factor(.5)
-fire.move(x,y).burst(12).finish();
+pz_fire = pizazz_create(PzParticle.fire).emit_factor(1)
+pz_fire.add_emitter(PzParticle.spark).emit_factor(.5)
+pz_fire.move(x,y).burst(12).finish();
 ```
 
-WARNING - if chaining methods together on the create_pizzaz() function, be careful with adding or getting 
-any emitters, as they will return the emitter struct instead of the pizazz struct. For exmaple, the
-following code will store the second emitter in the "fire" variable, instead of the pizazz system.
+>⚠️WARNING - When chaining methods together, be careful to pay attention to what each method returns, especially when accessing emitter methods. It's possible to accidentally return an emitter element instead of the pizazz element. For example:
 ```gml	
 //DO NOT do this. 
-//It will return the emitter element to the "fire" variable instead of the pizazz element:
-fire = create_pizazz(PzParticle.fire).add_emitter(PzParticle.spark)
+//It will return the emitter element to the "pz_fire" variable instead of the pizazz element:
+pz_fire = create_pizazz(PzParticle.fire).add_emitter(PzParticle.spark)
 ```
