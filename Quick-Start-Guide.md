@@ -69,7 +69,9 @@ When calling the `.add_emitter()` method, it returns the new emitter element (ra
 ```gml
 pz.fire_add_emitter(PzParticle.fire_ember,-10).move(x,y,10);
 ```
-N.B. that calling `.move()` from a **pizazz element** can (and will, by default) move all emitters, where calling `.move()` from an **emitter element** will only move that one emitter. So pay attention to call order when creating complex systems.
+The above code will move only the new emitter to `(x,y,10)`, rather than the whole system / pizazz element. 
+
+N.B. that calling `.move()` from a **pizazz element** can (and will, by default) move **all** emitters, where calling `.move()` from an **emitter element** will only move that one emitter. Be careful with order of operations when creating/manipulating complex systems, or you may get unexpected results.
 
 Another option for multiple emitters is to set an "emit factor" for each emitter.
 Emit factors alter the amount of particles that will spawn by whatever its factor is -- allowing you to stream different amounts of particles from each emitter regardless of the nubmer of particles you're emitting with the `.stream` or `.burst` method call. 
