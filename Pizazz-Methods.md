@@ -2,7 +2,7 @@ The following methods can be called from the pizazz element.
 Each method that returns the pizazz element can be chained together, as shown in the examples above.
 
  - [.add_emitter()](#add_emitterpzparticlepemit_default)
- - [.size()]
+ - [.size()](#sizewidth,heightps_shapeps_distrresize_emitters)
 
 ---
 ### ```.add_emitter(PzParticle.p,[emit_default])```
@@ -28,7 +28,6 @@ for separate burst and stream emit defaults, you can call `.emit_defaults()` fro
 
 ---
 
-[.size()]: /uri
 ### ```.size(width,height,[ps_shape],[ps_distr],[resize_emitters])```
 
 | Argument           | Type | Description |
