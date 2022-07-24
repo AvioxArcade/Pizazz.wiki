@@ -63,7 +63,7 @@ pz_fire.add_emitter(PzParticle.fire_ember,-10);
 pz_fire.move(x,y).stream();
 ```
 The above code creates a Pizazz element with two emitters: one that uses `PzParticle.fire`, and one that uses `PzParticle.fire_ember`.
-They each have unique emit defaults, so when calling `.stream()`, they will emit different amounts of particles per frame.
+They each have unique emit defaults, so when calling `.stream()`, they will emit their respective amounts of particles each frame.
 
 The `.add_emitter()` method returns this new emitter, so it's possible to set different stats for new emitters in one line:
 ```gml
