@@ -2,7 +2,7 @@ The following methods can be called from the pizazz element.
 Each method that returns the pizazz element can be chained together, as shown in the examples above.
 
  - [.add_emitter()](#add_emitterpzparticlepemit_default)
- - [.size()](#sizewidth,heightps_shapeps_distrresize_emitters)
+ - [.size()](https://github.com/AvioxArcade/Pizazz/wiki/Pizazz-Methods#sizewidthheightps_shapeps_distrresize_emitters)
 
 ---
 ### ```.add_emitter(PzParticle.p,[emit_default])```
