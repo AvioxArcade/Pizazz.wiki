@@ -33,6 +33,7 @@ pizazz_add_particle(p,PzParticle.fire);
 
 You can reference pizazz particles using the included `PZParticle` enum found in `pizazz_config`, or use strings if preferred. <br><br>
 
+[Return to Top](https://github.com/AvioxArcade/Pizazz/wiki/Quick-Start-Guide/)
 
 ## Creating and Using Your First Pizazz Element
 
@@ -105,3 +106,5 @@ To enhance usage of emit factors, any emit amount greater than 0 and less than 1
 //It will return the emitter element to the "pz_fire" variable instead of the pizazz element:
 pz_fire = create_pizazz(PzParticle.fire).add_emitter(PzParticle.spark)
 ```
+
+[Return to Top](https://github.com/AvioxArcade/Pizazz/wiki/Quick-Start-Guide/)
