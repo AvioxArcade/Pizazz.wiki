@@ -4,7 +4,7 @@ Welcome to Pizazz! I hope you find this library easy to learn and implement into
 
 ### Contents:
 
- - [Quick Start Guide][qs] (below)
+ - [Quick Start Guide](##Quick-Start) (below)
  - [Pizazz Functions](https://github.com/AvioxArcade/Pizazz/wiki/Functions)
  - [Pizazz Methods](https://github.com/AvioxArcade/Pizazz/wiki/Pizazz-Element-Methods)
  - [Pizazz Emitter Methods](https://github.com/AvioxArcade/Pizazz/wiki/Pizazz-Emitter-Methods)
