@@ -1,6 +1,5 @@
->:information_source:
-There is only one major function in Pizazz.
-Everything else will be done through pizazz methods
+## Function List
+- [create_pizazz()](#create_pizazzPzParticlepemit_default)
 
 ### ```create_pizazz([PzParticle.p], [emit_default])```
 ---
