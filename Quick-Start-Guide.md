@@ -58,7 +58,7 @@ You can also chain Pizazz methods together to create single-use, one-line effect
 pizazz_create(PzParticle.fire).move(x,y).burst(20).finish()
 ```
 
-For additional functionality with Pizazz elements, see [Pizazz Element Methods](https://github.com/AvioxArcade/Pizazz/wiki/Pizazz-Element-Methods).<br><br>
+For additional functionality with Pizazz elements, see [Pizazz Element Methods](https://github.com/AvioxArcade/Pizazz/wiki/Pizazz-Methods).<br><br>
 
 [Return to Top](https://github.com/AvioxArcade/Pizazz/wiki/Quick-Start-Guide/)<br><br>
 
