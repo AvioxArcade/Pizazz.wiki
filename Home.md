@@ -1,5 +1,16 @@
 # ✨ Pizazz ✨
 
+Welcome to Pizazz! I hope you find this library easy to learn and implement into your projects, and more importantly, takes some of the headaches of particle systems out of your workflow and keeps progress moving forward!
+
+### Contents:
+
+ - [Quick Start Guide][qs]
+ - [Pizazz Functions](https://github.com/AvioxArcade/Pizazz/wiki/Functions)
+ - [Pizazz Methods](https://github.com/AvioxArcade/Pizazz/wiki/Pizazz-Element-Methods)
+ - [Pizazz Emitter Methods](https://github.com/AvioxArcade/Pizazz/wiki/Pizazz-Emitter-Methods)
+
+
+[qs]: /url 
 ## Quick Start
 
 ### Setup
@@ -58,7 +69,7 @@ For additional functionality with Pizazz elements, see [Pizazz Element Methods](
 
 ## Using Multiple Emitters
 
-To create a particle system with multiple emitters, you will need to use `.add_emitter()` and its methods.
+To create a particle system with multiple emitters, you will need to use `.add_emitter()` and [its methods](https://github.com/AvioxArcade/Pizazz/wiki/Pizazz-Emitter-Methods).
 
 ```gml
 pz_fire = create_pizazz(PzParticle.fire,3);
