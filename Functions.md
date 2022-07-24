@@ -1,7 +1,7 @@
 ## Function List
-- [create_pizazz()](https://github.com/AvioxArcade/Pizazz/wiki/Functions#create_pizazzpzparticlep-emit_default)
+- [pizazz_create()](https://github.com/AvioxArcade/Pizazz/wiki/Functions#pizazz_createpzparticlep-emit_default)
 
-### ```create_pizazz([PzParticle.p], [emit_default])```
+### ```pizazz_create([PzParticle.p], [emit_default])```
 ---
 | Argument           | Type | Description |
 | --- | --- | --- |
