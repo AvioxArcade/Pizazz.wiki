@@ -2,8 +2,8 @@
 
 ### Quick Start Guide Contents:
  - [Setup](#Setup)
- - [Creating Your First Pizazz Element](#CreatingandUsingYourFirstPizazzElement)
- - [Using Multiple Emitters](#UsingMultipleEmitters)
+ - [Creating Your First Pizazz Element](#Creating-and-Using-Your-First-Pizazz-Element)
+ - [Using Multiple Emitters](#Using-Multiple-Emitters)
 
 ## Setup
 There are two scripts included in **Pizazz** that you can use for doing some setup: 
