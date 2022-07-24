@@ -10,7 +10,7 @@ There are two scripts included in **Pizazz** that you can use for doing some set
  - `pizazz_config.gml` - stores configuration data you can tweak to your liking
  - `pizazz_particles.gml` - contains some optional example particles to get you started. (this script isn't required)
 
-Particles are created the traditional way, then stored using `pizazz_add_particle()`.
+In Pizazz, particles are created the traditional way, then stored using `pizazz_add_particle()`.
 Here's an example of creating and storing a typical particle (as can be seen in `pizazz_particles`):
 
 ```gml
@@ -31,9 +31,9 @@ var p = part_type_create();
 pizazz_add_particle(p,PzParticle.fire);
 ```
 
-You can reference pizazz particles using the included `PZParticle` enum found in `pizazz_config`, or use strings if preferred. <br><br>
+You can reference Pizazz particles using the included `PzParticle` enum found in `pizazz_config`, or use strings if preferred. <br><br>
 
-[Return to Top](https://github.com/AvioxArcade/Pizazz/wiki/Quick-Start-Guide/)
+[Return to Top](https://github.com/AvioxArcade/Pizazz/wiki/Quick-Start-Guide/)<br><br>
 
 ## Creating and Using Your First Pizazz Element
 
@@ -53,14 +53,14 @@ pz_fire.finish();
  - Later, when calling `pz_fire.move(x,y)` and `pz_fire.stream()`, it will be moved to the given location and begin streaming at the previously set default amount (`3`)
  - Finally, calling `pz_fire.finish()`, the system will stop streaming particles, and once all particles are gone, the particle system and pizazz element will be destroyed.
 
-You can also chain Pizazz methods together to create single-use, one-line effects that will queue to destroy on their own.
+You can also chain Pizazz methods together to create single-use, one-line effects that will queue to destroy on their own:
 ```gml
 pizazz_create(PzParticle.fire).move(x,y).burst(20).finish()
 ```
 
-For additional functionality with Pizazz elements, see [Pizazz Element Methods](https://github.com/AvioxArcade/Pizazz/wiki/Pizazz-Element-Methods).
+For additional functionality with Pizazz elements, see [Pizazz Element Methods](https://github.com/AvioxArcade/Pizazz/wiki/Pizazz-Element-Methods).<br><br>
 
-[Return to Top](https://github.com/AvioxArcade/Pizazz/wiki/Quick-Start-Guide/)
+[Return to Top](https://github.com/AvioxArcade/Pizazz/wiki/Quick-Start-Guide/)<br><br>
 
 ## Using Multiple Emitters
 
@@ -80,31 +80,31 @@ pz_fire.add_emitter(PzParticle.fire_ember,-10).move(x,y,10);
 ```
 The above code will move only the new emitter to `(x,y,10)`, rather than the whole system / pizazz element. 
 
-N.B. that calling `.move()` from a **pizazz element** can (and will, by default) move **all** emitters, where calling `.move()` from an **emitter element** will only move that one emitter. Be careful with order of operations when creating/manipulating complex systems, or you may get unexpected results.
+N.B. that calling `.move()` from a **pizazz element** can (and will, by default) move **all** emitters, while calling `.move()` from an **emitter element** will only move that one emitter. Be careful with order of operations when creating/manipulating complex systems, or you may get unexpected results.
+
+### Emit Factors
 
 Another option for multiple emitters is to set an "emit factor" for each emitter.
-Emit factors alter the amount of particles that will spawn by whatever its factor is -- allowing you to stream different amounts of particles from each emitter regardless of the nubmer of particles you're emitting with the `.stream` or `.burst` method call. 
+Emit factors alter the amount of particles that each emitter will stream or burst, allowing you to still call `.stream()` or `.burst()` with varied particle amounts and the relative correct amount of each particle.
 
 ```gml
 pz_fire = pizazz_create(PzParticle.fire).emit_factor(1)
-pz_fire.add_emitter(PzParticle.spark).emit_factor(.5)
+pz_fire.add_emitter(PzParticle.fire_ember).emit_factor(.5)
 pz_fire.move(x,y).burst(12).finish();
 ```
 
 The above code will create a similar setup as before, except the emit factors will be set to 1 and .5, and emit defaults will be left at their default value of 1 (as configured in `pizazz_config`).
 The system will then be moved, burst 12 particles from the `PzParticle.fire` 
-emitter and 6 particles from `PzParticle.spark` emitter (because of the `.5` emit factor), then queue
+emitter and 6 particles from `PzParticle.fire_ember` emitter (because of the `.5` emit factor), then queue
 the system to be automatically destroyed after all particles are gone.
 
-> ℹ️ NOTE - the emit factor of any emitter is `1` by default, so calling `.emit_factor(1)` as above is redundant, and is only there for demonstrative purposes.
+> ℹ️ NOTE - the emit factor of any emitter is `1` by default, so calling `.emit_factor(1)` as above is redundant, and is only shown here for demonstrative purposes.
 
-To enhance usage of emit factors, any emit amount greater than 0 and less than 1 is converted to it's respective chance for streaming negative amounts of particles in traditional stream and burst calls. For example, .5 is converted to `-2` (1:2 chance), .1 is converted to `-10` (1:10 chance), and so on.
+To enhance usage of emit factors, when the emit amount is between 0 and 1, it is converted to a negative number to create a chance of spawning, just like the traditional system uses for stream and burst calls. For example, an emit amount of `.5` is converted to `-2` (1:2 chance), `.1` is converted to `-10` (1:10 chance), and so on.
 
->⚠️WARNING - When chaining methods together, be careful to pay attention to what each method returns, especially when accessing emitter methods. It's possible to accidentally return an emitter element instead of the pizazz element. For example:
-```gml	
-//DO NOT do this. 
-//It will return the emitter element to the "pz_fire" variable instead of the pizazz element:
-pz_fire = create_pizazz(PzParticle.fire).add_emitter(PzParticle.spark)
-```
+This is true weather or not you are using emit defaults or emit factors, so an emitter with a emit factor of `1` that bursts .5 particles (e.g. `pz_fire.burst(.5)`) would have a 50% chance of spawning 1 particle, and would be the same as calling `pz_fire.burst(-2)`.
 
-[Return to Top](https://github.com/AvioxArcade/Pizazz/wiki/Quick-Start-Guide/)
+For additional functionality with Emitter elements, see [Emitter Methods](https://github.com/AvioxArcade/Pizazz/wiki/Emitter-Methods).
+<br><br>
+
+[Return to Top](https://github.com/AvioxArcade/Pizazz/wiki/Quick-Start-Guide/)<br><br>
