@@ -64,7 +64,7 @@ For additional functionality with Pizazz elements, see [Pizazz Element Methods](
 
 ## Using Multiple Emitters
 
-To create a particle system with multiple emitters, you will need to use `.add_emitter()` and [its methods](https://github.com/AvioxArcade/Pizazz/wiki/Pizazz-Emitter-Methods).
+To create a particle system with multiple emitters, you will need to use `.add_emitter()` and [its methods](https://github.com/AvioxArcade/Pizazz/wiki/Emitter-Methods).
 
 ```gml
 pz_fire = create_pizazz(PzParticle.fire,3);
