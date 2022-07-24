@@ -67,7 +67,7 @@ They each have unique emit defaults, so when calling `.stream()`, they will emit
 
 When calling the `.add_emitter()` method, it returns the new emitter element (rather than the Pizazz element), so it's possible to set different stats for new emitters in one line:
 ```gml
-pz.fire_add_emitter(PzParticle.fire_ember,-10).move(x,y,10);
+pz_fire.add_emitter(PzParticle.fire_ember,-10).move(x,y,10);
 ```
 The above code will move only the new emitter to `(x,y,10)`, rather than the whole system / pizazz element. 
 
