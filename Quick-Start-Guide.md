@@ -1,4 +1,10 @@
 [Return to Homepage](https://github.com/AvioxArcade/Pizazz/wiki)
+
+### Quick Start Guide Contents:
+ - [Setup](#Setup)
+ - [Creating Your First Pizazz Element](#CreatingandUsingYourFirstPizazzElement)
+ - [Using Multiple Emitters](#UsingMultipleEmitters)
+
 ## Setup
 There are two scripts included in **Pizazz** that you can use for doing some setup: 
  - `pizazz_config.gml` - stores configuration data you can tweak to your liking
@@ -52,6 +58,8 @@ pizazz_create(PzParticle.fire).move(x,y).burst(20).finish()
 ```
 
 For additional functionality with Pizazz elements, see [Pizazz Element Methods](https://github.com/AvioxArcade/Pizazz/wiki/Pizazz-Element-Methods).
+
+[Return to Top](https://github.com/AvioxArcade/Pizazz/wiki/Quick-Start-Guide/)
 
 ## Using Multiple Emitters
 
