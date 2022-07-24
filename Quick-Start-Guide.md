@@ -1,4 +1,4 @@
-
+[Return to Homepage](https://github.com/AvioxArcade/Pizazz/wiki)
 ## Setup
 There are two scripts included in **Pizazz** that you can use for doing some setup: 
  - `pizazz_config.gml` - stores configuration data you can tweak to your liking
