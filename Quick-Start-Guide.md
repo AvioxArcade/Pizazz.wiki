@@ -65,6 +65,12 @@ pz_fire.move(x,y).stream();
 The above code creates a Pizazz element with two emitters: one that uses `PzParticle.fire`, and one that uses `PzParticle.fire_ember`.
 They each have unique emit defaults, so when calling `.stream()`, they will emit different amounts of particles per frame.
 
+The `.add_emitter()` method returns this new emitter, so it's possible to set different stats for new emitters in one line:
+```gml
+pz.fire_add_emitter(PzParticle.fire_ember,-10).move(x,y,10);
+```
+N.B. that calling `.move()` from a **pizazz element** can (and will, by default) move all emitters, where calling `.move()` from an **emitter element** will only move that one emitter. So pay attention to call order when creating complex systems.
+
 Another option for multiple emitters is to set an "emit factor" for each emitter.
 Emit factors alter the amount of particles that will spawn by whatever its factor is -- allowing you to stream different amounts of particles from each emitter regardless of the nubmer of particles you're emitting with the `.stream` or `.burst` method call. 
 
@@ -74,12 +80,14 @@ pz_fire.add_emitter(PzParticle.spark).emit_factor(.5)
 pz_fire.move(x,y).burst(12).finish();
 ```
 
-The above code will create a similar setup as before, except the emit factors will be set to 1 and .5, and don't set any emit defaults.<br>
-The third line of code will then move the emitters, burst 12 particles from the `PzParticle.fire` 
+The above code will create a similar setup as before, except the emit factors will be set to 1 and .5, and emit defaults will be left at their default value of 1 (as configured in `pizazz_config`).
+The system will then be moved, burst 12 particles from the `PzParticle.fire` 
 emitter and 6 particles from `PzParticle.spark` emitter (because of the `.5` emit factor), then queue
 the system to be automatically destroyed after all particles are gone.
 
 > ℹ️ NOTE - the emit factor of any emitter is `1` by default, so calling `.emit_factor(1)` as above is redundant, and is only there for demonstrative purposes.
+
+To enhance usage of emit factors, any emit amount greater than 0 and less than 1 is converted to it's respective chance for streaming negative amounts of particles in traditional stream and burst calls. For example, .5 is converted to `-2` (1:2 chance), .1 is converted to `-10` (1:10 chance), and so on.
 
 >⚠️WARNING - When chaining methods together, be careful to pay attention to what each method returns, especially when accessing emitter methods. It's possible to accidentally return an emitter element instead of the pizazz element. For example:
 ```gml	
