@@ -1,4 +1,4 @@
-[Return to Homepage](https://github.com/AvioxArcade/Pizazz/wiki)
+[Return to Wiki Homepage](https://github.com/AvioxArcade/Pizazz/wiki)
 
 ### Quick Start Guide Contents:
  - [Setup](#Setup)
