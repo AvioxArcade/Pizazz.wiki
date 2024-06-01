@@ -32,7 +32,7 @@ pizazz_add_particle(p,PzParticle.fire);
 ```
 You can reference Pizazz particles using the included `PzParticle` enum found in `pizazz_config`, or use strings if preferred. <br><br>
 
-**NOTE** - You can use [The Particle System Editor](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Particle_Systems.htm) to visually create your particles, then use the **Copy GML to Clipboard** button to generate the GML code for them. Just strip out all the `part_type_` lines and add that particle to pizazz using `pizazz_add_particle()`
+**NOTE** - You can use [The Particle System Editor](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Particle_Systems.htm) to visually create your particles, then use the **Copy GML to Clipboard** button to generate the GML code for them. Just strip out all the `part_type_` lines and add that particle to pizazz using `pizazz_add_particle()` as shown above
 
 [Return to Top](https://github.com/AvioxArcade/Pizazz/wiki/Quick-Start-Guide/)<br><br>
 
