@@ -1,3 +1,6 @@
+### <a id="top"></a>
+
+
 ## Function List
 - [pizazz_create([PzParticle_or_Asset], [emit_default])](https://github.com/AvioxArcade/Pizazz/wiki/Functions#pizazz_createpzparticlep-emit_default)
 - [pizazz_exists(pizazz_element)](https://github.com/AvioxArcade/Pizazz/wiki/Functions#pizazz_existspizazz_element)
@@ -81,3 +84,10 @@ The included (optional) `pizazz_particles` script is set up to use the enum `PzP
 >pizazz_add_particle(p, PzParticle.fire);
 >```
 >The above example creates a particle type with the given parameters, then stores a reference to it in the pizazz system with the given key `PzParticle.fire`
+
+
+
+
+
+
+[Return to Top](#top)
