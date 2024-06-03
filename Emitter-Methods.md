@@ -44,7 +44,7 @@ Will also set the emitter shape and distribution if provided.
 >```gml
 > pz_fire.add_emitter(PzParticle.ember).size(20,20,ps_shape_ellipse,ps_distr_linear)
 >```
->The above example adds a new emitter to the existing `pz_fire` pizazz element with the `PzParticle.ember` particle type, then sets the width, height, shape, and distribution of that new emitter to the given arguments.
+>The above example adds a new emitter to the existing `pz_fire` pizazz element (with the pizazz element's default emitter values for e.g. `size`, `location`, `shape`, and `distribution`). The new emitter is given the `PzParticle.ember` particle type, then sets the width, height, shape, and distribution of that new emitter to the given arguments, overriding the pizazz element's default values.
 
 
 
@@ -242,7 +242,7 @@ If the emitter was previously paused, it resumes streaming at the same amounts w
 >    pz_rain_hail.pause_resume();
 >}
 >```
->The above example adds a new emitter to an existing `pz_rain` pizazz element with the pizazz element's default emitter values for size, location, shape, and distribution. The new emitter is given the `PzParticle.hail` particle type and has the `emit default` set to `2`, then starts streaming `2` particles per frame. This new hail emitter is stored in a `pz_rain_hail` variable.<br>
+>The above example adds a new emitter to an existing `pz_rain` pizazz element (with the pizazz element's default emitter values for e.g. `size`, `location`, `shape`, and `distribution`). The new emitter is given the `PzParticle.hail` particle type and has the `emit default` set to `2`, then starts streaming `2` particles per frame. A reference to the new hail emitter is then stored in a `pz_rain_hail` variable.<br>
 >In the step event, anytime the spacebar is pressed, it pauses or resumes the hail emitter.
 
 [Return to Top](#top)
