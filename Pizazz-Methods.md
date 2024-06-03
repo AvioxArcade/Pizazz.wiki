@@ -3,7 +3,7 @@
 # Pizazz Methods
 
 The following methods can be called from the pizazz element. <br>
-Methods that returns the pizazz element or an emitter element can be chained together, as shown in the examples in the [Quick Start Guide](https://github.com/AvioxArcade/Pizazz/wiki/Quick-Start-Guide).
+Methods that return the pizazz element or an emitter element can be chained together, as shown in the examples in the [Quick Start Guide](https://github.com/AvioxArcade/Pizazz/wiki/Quick-Start-Guide).
 
  - [.add_emitter(PzParticle, [emit_default])](#add_emitterpzparticlepemit_default)
  - [.size(width, height, [ps_shape], [ps_distr], [resize_emitters])](https://github.com/AvioxArcade/Pizazz/wiki/Pizazz-Methods#sizewidthheightps_shapeps_distrresize_emitters)
