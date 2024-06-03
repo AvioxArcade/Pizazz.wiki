@@ -1,6 +1,7 @@
 [Return to Wiki Homepage](https://github.com/AvioxArcade/Pizazz/wiki)
 
 ### Quick Start Guide Contents:
+ - [Before you Start](#Before-you-Start)
  - [Setup](#Setup)
  - [Creating Your First Pizazz Element](#Creating-and-Using-Your-First-Pizazz-Element)
  - [Using Multiple Emitters](#Using-Multiple-Emitters)
