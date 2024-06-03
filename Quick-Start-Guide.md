@@ -108,4 +108,3 @@ For additional functionality with Emitter elements, see [Emitter Methods](https:
 <br><br>
 
 [Return to Top](https://github.com/AvioxArcade/Pizazz/wiki/Quick-Start-Guide/)<br><br>
-[Return to Wiki Homepage](https://github.com/AvioxArcade/Pizazz/wiki)
