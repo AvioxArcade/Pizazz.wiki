@@ -51,7 +51,7 @@ Will also set the emitter shape and distribution if provided.
 
 
 
-
+[Return to Top](#top)
 <br>
 
 ---
@@ -80,7 +80,7 @@ The optional `z` value is subtracted from the `y` to e.g. mimic height in a top-
 
 
 
-
+[Return to Top](#top)
 <br>
 
 ---
@@ -115,7 +115,7 @@ a per-emitter basis if `resize_emitters` is set to true(default)
 >The above example adds a new emitter to the existing `pz_fire` pizazz element (with the pizazz element's default emitter values for e.g. `size`, `location`, `shape`, and `distribution`). The new emitter is given the `PzParticle.fire` particle type, then sets the emitter to emit in a line with the given start and end coordinates, instead of using the pizazz element's default values.
 
 
-
+[Return to Top](#top)
 <br>
 
 ---
@@ -148,7 +148,7 @@ Until/unless the offsets are changed, any time the pizazz element or this emitte
 
 
 
-
+[Return to Top](#top)
 <br>
 
 ---
@@ -183,7 +183,7 @@ If a real number between 0 and 1 is provided (or calculated from the `emit facto
 
 
 
-
+[Return to Top](#top)
 <br>
 
 ---
@@ -221,7 +221,7 @@ If a real number between 0 and 1 is provided (or calculated from the `emit facto
 
 
 
-
+[Return to Top](#top)
 <br>
 
 ---
@@ -257,7 +257,7 @@ If the emitter was previously paused, it resumes streaming at the same amounts w
 
 
 
-
+[Return to Top](#top)
 <br>
 
 ---
@@ -302,7 +302,7 @@ NOTE - each emitter is designed to either use an `emit default` OR an `emit fact
 
 
 
-
+[Return to Top](#top)
 <br>
 
 ---
@@ -341,7 +341,7 @@ NOTE - each emitter is designed to either use an `emit default` OR an `emit fact
 
 
 
-
+[Return to Top](#top)
 <br>
 
 ---
@@ -367,9 +367,7 @@ If the `key` value cannot be found, no change will be made. (an error will be lo
 
 
 
-
+[Return to Top](#top)
 <br>
 
 ---
-
-[Return to Top](#top)
