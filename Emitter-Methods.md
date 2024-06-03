@@ -16,6 +16,7 @@ Ultimately, they work the same as the [Pizazz Methods](https://github.com/AvioxA
 - [.pause_resume()](#pause_resume)
 - [.emit_defaults([burst_amount], [stream_amount])](#emit_defaultsburst_amount-stream_amount)
 - [.emit_factor([amount])](#emit_factoramount)
+- [.change_particle(key)](#change_particlekey)
 
 
 
@@ -330,5 +331,45 @@ NOTE - each emitter is designed to either use an `emit default` OR an `emit fact
 >```
 >The above example creates a pizazz element with two emitters: a `PzParticle.fire` emitter with the default `emit factor` of `1` and a `PzParticle.fire_ember` emitter with an `emit factor` of `0.5`.<br>
 >Then, when streaming the pizazz element, `12` particles are streamed from the `PzParticle.fire` emitter and `6` particles (`12` * `0.5`) from the `PzParticle.fire_ember` emitter.
+
+
+
+
+
+
+
+
+
+
+
+<br>
+
+---
+<br>
+
+## ```.change_particle(key)```
+| Argument  | Type | Description |
+| --- | --- | --- |
+key | PzParticle key (enum, int, or string) | the key to the new pizazz particle to be used.
+
+Changes the particle type of the emitter. 
+
+If the `key` value cannot be found, no change will be made. (an error will be logged as a debug message)
+
+**Returns**: emitter element (self)
+
+>#### Example
+>```gml
+>pz_fire_emitter.change_particle(PzParticle.bluefire)
+>```
+>The above example changes the particle type of the `pz_fire_emitter` emitter element to `PzParticle.bluefire`
+
+
+
+
+
+<br>
+
+---
 
 [Return to Top](#top)
