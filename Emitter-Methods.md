@@ -7,7 +7,7 @@ Ultimately, they work the same as the [Pizazz Methods](https://github.com/AvioxA
 
 
 ## Function List
-- [.size(width, height, [ps_shape], [ps_distr])](#sizew-h-shape-distribution)
+- [.size(width, height, [ps_shape], [ps_distr])](#sizewidth-height-ps_shape-ps_distr)
 - [.move(x,y,[z])](#.movexyz)
 - [.line()]()
 ---
