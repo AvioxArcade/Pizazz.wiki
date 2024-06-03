@@ -350,7 +350,7 @@ NOTE - each emitter is designed to either use an `emit default` OR an `emit fact
 ## ```.change_particle(key)```
 | Argument  | Type | Description |
 | --- | --- | --- |
-key | PzParticle key (enum, int, or string) | the key to the new pizazz particle to be used.
+key | pizazz particle key (integer OR string) | the key to the new pizazz particle to be used.
 
 Changes the particle type of the emitter. 
 
