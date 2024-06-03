@@ -95,3 +95,4 @@ The included (optional) `pizazz_particles` script is set up to use the enum `PzP
 
 
 [Return to Top](#top)
+### Up Next: [Pizazz Methods](https://github.com/AvioxArcade/Pizazz/wiki/Pizazz-Methods)
