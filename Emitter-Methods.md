@@ -120,7 +120,7 @@ Until/unless the offsets are changed, any time the pizazz element or this emitte
 >```gml
 > pz_fire = create_pizazz(PzParticle.fire)
 > pz_fire.add_emitter(PzParticle.embers).offsets(0,-10)
-> pz_fire.move(x,y).stream(1); //because of the offset, the added `PzParticle.embers` emitter will move to (x, y-10)
+> pz_fire.move(x,y).stream(1);  //because of the offset, the `PzParticle.embers` emitter will move to (x, y-10)
 >```
 >The above example creates a pizazz element with a `PzParticle.fire` emitter, then adds a new emitter to the pizazz element with the `PzParticle.embers` particle type, then sets that emitter's (x, y) offset to the given values. It then moves the pizazz element to the calling instance's locaiton and begins streaming from both emitters at `1` particle per frame.<br>When the `pz_fire` pizazz element is moved, the `PzParticle.fire` emitter will move to `(x, y)` but the `PzParticle.embers` emitter will move to `(x, y-10)`
 
