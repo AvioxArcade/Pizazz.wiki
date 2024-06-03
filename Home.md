@@ -51,4 +51,6 @@ effects are possible in just one line of code:
 create_pizazz(PzParticle.fire).move(x,y).burst(10).finish();
 ```
 
-For more information on using Pizazz, please check out the rest of the Wiki or the [Quick Start Guide](https://github.com/AvioxArcade/Pizazz/wiki/Quick-Start-Guide)
+For more information on using Pizazz, please check out the rest of the Wiki.
+
+Up Next: [Quick Start Guide](https://github.com/AvioxArcade/Pizazz/wiki/Quick-Start-Guide)
