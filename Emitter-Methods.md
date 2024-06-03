@@ -13,6 +13,7 @@ Ultimately, they work the same as the [Pizazz Methods](https://github.com/AvioxA
 - [.offsets(xOff, yOff)](#offsetsxOff-yOff)
 - [.burst([amount])](#burstamount)
 - [.stream([amount])](#streamamount)
+- [.pause_resume()](#pauseresume)
 
 
 
@@ -210,5 +211,38 @@ If a real number between 0 and 1 is provided (or calculated from the `emit facto
 > pz_fire.add_emitter(PzParticle.embers,10).stream();
 >```
 >The above example adds a new emitter to an existing `pz_fire` pizazz element with the pizazz element's default emitter values for size, shape, location, and distribution. The new emitter is given `PzParticle.embers` particle type and has the `emit default` set to `10`, then starts streaming `10` particles per frame on that newly added emitter.
+
+
+
+
+
+
+<br>
+
+---
+<br>
+
+## ```.pause_resume()```
+
+If the emitter is streaming, it stops streaming when this is called. <br>
+If the emitter was previously paused, it resumes streaming at the same amounts when this is called.
+
+**NOTE** - pausing an emitter then calling stream() overrides any paused state.
+
+**Returns**: emitter element (self)
+
+>#### Example
+>```gml
+>///create event
+> pz_rain_hail = pz_rain.add_emitter(PzParticle.hail,2).stream()
+>```
+>```gml
+>///step event
+>if keyboard_check_pressed(vk_space){
+>    pz_rain_hail.pause_resume();
+>}
+>```
+>The above example adds a new emitter to an existing `pz_rain` pizazz element with the pizazz element's default emitter values for size, location, shape, and distribution. The new emitter is given the `PzParticle.hail` particle type and has the `emit default` set to `2`, then starts streaming `2` particles per frame. This new hail emitter is stored in a `pz_rain_hail` variable.<br>
+>In the step event, anytime the spacebar is pressed, it pauses or resumes the hail emitter.
 
 [Return to Top](#top)
