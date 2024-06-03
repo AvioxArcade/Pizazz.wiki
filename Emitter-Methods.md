@@ -189,24 +189,26 @@ If a real number between 0 and 1 is provided (or calculated from the `emit facto
 | --- | --- | --- |
 [amount] | Real | (optional) The number of particles to stream from the emitter.
 
-Bursts particles from the emitter.
+Streams the given number of particles from the emitter each frame until stopped, paused, or destroyed.
 
 
-If **no amount** is provided, the emitter will attempt to burst the amount of particles set by `.emit_defaults()` or during emitter creation.<br>
-If an amount argument **is provided,** the `emit default` will be ignored and the emitter will burst the given amount, adjusted by the `emit factor` (if set)
+To stop streaming, call `.stream(0)`.<br>
+To pause streaming, call `.pause_resume()`.<br>
 
 
-If a real number between 0 and 1 is provided (or calculated from the `emit factor`), it will be converted to the appropriate negative number supported by particle systems, in which case the emitter will produce particles based on random chance. For example, if you have the amount set to .5, it will be converted to -2, which means there is a 1:2 chance that a particle will be produced.
+If **no amount** is provided, the emitter will attempt to stream the amount of particles set by `.emit_defaults()` or during emitter creation.<br>
+If an amount argument **is provided,** the `emit default` will be ignored and the emitter will stream the given amount, adjusted by the `emit factor` (if set)
+
+
+If a real number between 0 and 1 is provided (or calculated from the `emit factor`), it will be converted to the appropriate negative number supported by particle systems, in which case the emitter will produce particles based on random chance. For example, if you have the amount set to .5, it will be converted to -2, which means there is a 1:2 chance that a particle will be produced each frame.
 
 
 **Returns**: emitter element (self)
 
 >#### Example
 >```gml
-> pz_fire_embers = pz_fire.add_emitter(PzParticle.embers)
-> pz_fire_embers.burst(10)
+> pz_fire.add_emitter(PzParticle.embers,10).stream();
 >```
->The above example adds a new emitter to an existing `pz_fire` pizazz element and assigns a reference of that pizazz emitter element to `pz_fire_embers`. It then bursts `10` particles from that emitter only.
-
+>The above example adds a new emitter to an existing `pz_fire` pizazz element with the pizazz element's default emitter values for size, shape, location, and distribution. The new emitter is given `PzParticle.embers` particle type and has the `emit default` set to `10`, then starts streaming `10` particles per frame on that newly added emitter.
 
 [Return to Top](#top)
