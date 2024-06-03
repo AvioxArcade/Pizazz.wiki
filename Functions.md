@@ -1,6 +1,7 @@
 ## Function List
 - [pizazz_create()](https://github.com/AvioxArcade/Pizazz/wiki/Functions#pizazz_createpzparticlep-emit_default)
 - [pizazz_exists()](https://github.com/AvioxArcade/Pizazz/wiki/Functions#pizazz_existspizazz_element)
+- [pizazz_add_particle()](https://github.com/AvioxArcade/Pizazz/wiki/Functions#pizazz_add_particleparticle_id-key)
 
 ### ```pizazz_create([PzParticle_or_Asset], [emit_default])```
 ---
@@ -38,3 +39,16 @@ Optionally, you can provide the particle to be used for the first emitter (will 
 Used to check if the given pizazz element exists.
 
 **Returns**: Boolean
+
+### ```pizazz_add_particle(particle_id, key)```
+---
+| Argument           | Type | Description |
+| --- | --- | --- |
+| `particle_id` | Particle Type ID | the Particle Type ID returned when calling `part_type_create()` |
+| `key` | integer OR string | the key to reference this particle type elsewhere in pizazz |
+
+Adds a particle type to the pizazz system that can be referenced by the provided key (integer or string).
+
+the (optional) included `pizazz_particles` script is set up to use the enum `PzParticle` for pizazz particle keys, but strings may be used instead if preferred.
+
+**Returns**: N/A
