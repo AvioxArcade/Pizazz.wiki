@@ -5,7 +5,7 @@
 ---
 | Argument           | Type | Description |
 | --- | --- | --- |
-| `[PzParticle_or_Ref]` | pizazz key OR Asset Reference  | (optional) the `pizazz_particles` key or Particle System Reference of the desired particle(s) |
+| `[PzParticle_or_Ref]` | pizazz key OR Asset Reference  | (optional) the `pizazz_particles` **key** or **Particle System Asset Reference** of the desired particle(s) |
 | `[emit_default]` | real     | (optional) the default amount of particles the emitter should burst or stream |
 
 Creates a new pizazz element struct. 
