@@ -7,13 +7,12 @@ Welcome to Pizazz!
 - #### [Download the YYPMS](https://github.com/AvioxArcade/Pizazz/releases)
 
 
-### Wiki Contents:
+## Wiki Contents:
 
  - [Quick Start Guide](https://github.com/AvioxArcade/Pizazz/wiki/Quick-Start-Guide)
  - [Functions](https://github.com/AvioxArcade/Pizazz/wiki/Functions)
  - [Pizazz Methods](https://github.com/AvioxArcade/Pizazz/wiki/Pizazz-Methods)
  - [Emitter Methods](https://github.com/AvioxArcade/Pizazz/wiki/Emitter-Methods)
-
 
 
 ## Some Pizazz Use Cases
@@ -52,4 +51,4 @@ effects are possible in just one line of code:
 create_pizazz(PzParticle.fire).move(x,y).burst(10).finish();
 ```
 
-For more information on using Pizazz, please check out the [the Wiki](https://github.com/AvioxArcade/Pizazz/wiki) or the [Quick Start Guide](https://github.com/AvioxArcade/Pizazz/wiki/Quick-Start-Guide)
+For more information on using Pizazz, please check out the rest of the Wiki or the [Quick Start Guide](https://github.com/AvioxArcade/Pizazz/wiki/Quick-Start-Guide)
