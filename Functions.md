@@ -1,11 +1,11 @@
 ## Function List
 - [pizazz_create()](https://github.com/AvioxArcade/Pizazz/wiki/Functions#pizazz_createpzparticlep-emit_default)
 
-### ```pizazz_create([PzParticle.p], [emit_default])```
+### ```pizazz_create([PzParticle_or_Asset], [emit_default])```
 ---
 | Argument           | Type | Description |
 | --- | --- | --- |
-| `[PzParticle_or_Ref]` | pizazz particle key OR Asset  | (optional) the `pizazz_particles` **key** or **Particle System Asset** of the desired particle(s) |
+| `[PzParticle_or_Asset]` | pizazz particle key OR Asset  | (optional) the `pizazz_particles` **key** or **Particle System Asset** of the desired particle(s) |
 | `[emit_default]` | real     | (optional) the default amount of particles the emitter should burst or stream |
 
 Creates a new pizazz element struct. 
