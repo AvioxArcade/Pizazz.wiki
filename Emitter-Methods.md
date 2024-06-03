@@ -14,6 +14,7 @@ Ultimately, they work the same as the [Pizazz Methods](https://github.com/AvioxA
 - [.burst([amount])](#burstamount)
 - [.stream([amount])](#streamamount)
 - [.pause_resume()](#pause_resume)
+- [.emit_defaults([burst_amount], [stream_amount])](#emit_defaultsburst_amount-stream_amount)
 
 
 
@@ -246,5 +247,50 @@ If the emitter was previously paused, it resumes streaming at the same amounts w
 >```
 >The above example adds a new emitter to an existing `pz_rain` pizazz element (with the pizazz element's default emitter values for e.g. `size`, `location`, `shape`, and `distribution`). The new emitter is given the `PzParticle.hail` particle type and has the `emit default` set to `2`, then starts streaming `2` particles per frame. A reference to the new hail emitter is then stored in a `pz_rain_hail` variable.<br>
 >In the step event, anytime the spacebar is pressed, it pauses or resumes the hail emitter.
+
+
+
+
+
+
+
+
+
+<br>
+
+---
+<br>
+
+## ```.emit_defaults([burst_amount], [stream_amount])```
+| Argument  | Type | Description |
+| --- | --- | --- |
+[burst_amount] | Real | (optional) The default amount of particles to burst when calling `.burst()`
+[stream_amount] | Real | (optional) The default amount of particles to stream when calling `.stream()`
+
+Sets a default amount of particles to be bursted/streamed from the emitter and removes any previously set emit factor. 
+
+Using this method also allows for separate burst or stream emit defaults (rather than them being the same amount, as is done when providing an `emit_default` when creating an emitter) 
+
+If a real number between 0 and 1 is provided for either argument, it will be converted to the appropriate negative number supported by particle systems, in which case the emitter will produce particles based on random chance. For example, if you have the `stream_amount` set to .5, it will be converted to -2, which means there is a 1:2 chance that a particle will be produced each frame.
+
+If an argument is not provided, it will not be changed. 
+
+NOTE - each emitter is designed to either use an `emit default` OR an `emit factor`,  not both. When calling this, any previously set `emit factor` will be overridden.
+
+**Returns**: emitter element (self)
+
+>#### Example
+>```gml
+>///create
+> pz_rain = create_pizazz(PzParticle.rain,10);
+> pz_rain_hail = pz_rain.add_emitter(PzParticle.hail).emit_defaults(5,2)
+>
+> ///elsewhere
+> pz_rain.stream(); //this will stream 10 rain particles and 2 hail particles per frame
+> pz_rain_hail.burst(); //this will burst 5 hail particles
+> pz_rain_hail.stream(); //this will stream 2 hail particles only
+>```
+>The above example creates a new pizazz element with a `PzParticle.rain` emitter and sets the default burst and stream amounts to `10` (which is also applied to the `PzParticle.rain` emitter). The pizazz element is stored in `pz_rain`.<br>
+>Then a new emitter is added to the pizazz element (with the pizazz element's default emitter values). The new emitter is given the `PzParticle.hail` particle type and has the `burst default` set to 5 and the `stream default` set to 2, instead of using the `10` set in the pizazz element previously.
 
 [Return to Top](#top)
