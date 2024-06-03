@@ -16,8 +16,8 @@ Welcome to Pizazz!
 
 
 
-## Pizazz Examples 
-### Quick Setup
+## Some Pizazz Use Cases
+### Quick to Setup
 Traditionally, to create a particle system and immediately use it, your code would look something like this:
 	  
 ```gml
