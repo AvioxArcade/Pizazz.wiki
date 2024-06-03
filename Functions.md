@@ -12,7 +12,7 @@ Creates a new pizazz element struct.
 
 Optionally, you can provide the particle to be used for the first emitter (will not be created unless provided) and its burst and stream emit defaults (set to the `__pizazz_emit_default` macro in `pizazz_config` if not provided).
 
-If a **Particle System Asset** is provided for the first argument, it will import the entire Particle System for immediate use (including stream amounts).
+**NOTE** -- If a **Particle System Asset** is provided for the first argument, it will import the entire Particle System for immediate use (including all emitters & stream amounts).
 
 **Returns**: a pizazz element (struct, instance of `__pizazz_element`)
 
