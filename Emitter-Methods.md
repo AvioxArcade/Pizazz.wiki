@@ -4,18 +4,25 @@ These methods can be used to modify emitter elements returned from `.add_emitter
 ## Function List
 - [.size()](https://github.com/AvioxArcade/Pizazz/wiki/Emitter-Methods#sizew-h-shape-distribution)
 ---
-## ```.size(w, h, [shape], [distribution])```
+## ```.size(width, height, [shape], [distribution])```
 
 | Argument           | Type | Description |
 | --- | --- | --- |
-| `w` | real  | the desired width of the emitter |
-| `h` | real  | the desired width of the emitter |
+| `width` | real  | the desired width of the emitter |
+| `height` | real  | the desired width of the emitter |
 | `[shape]` | ps_shape_ const | (optional) the desired shape of the emitter |
 | `[distribution]` | ps_distr_ const | (optional) the desired distribution of the emitter |
 
-Adds an emitter to the pizazz struct at the default values set in `pizazz_config`. 
-Optionally, you can pass in a custom emit default which will set both the
-burst default and stream default values for use with `.stream()` and `.burst()` without any arguments.
-for separate burst and stream emit defaults, you can call `.emit_defaults()` from the emitter struct
+Resizes the current emitter to the given width and height.
+Will also set the emitter shape and distribution if provided. 
 
-**Returns**: a new emitter element (struct, instance of `__emitter_element`)
+**NOTE** - if using the ps_shape_line shape, using method `.line()` is suggested, or your results my be inconsistent<br>
+**WARNING** -  calling .size() from the pizzaz element can override changes set here on a per-emitter basis if `resize_emitters` is set to true(default)
+
+**Returns**: emitter element (self)
+
+>#### Example
+>```gml
+> pz_fire.add_emitter(PzParticle.ember).size(20,20,ps_shape_ellipse,ps_distr_linear)
+>```
+>The above example adds a new emitter to the existing `pz_fire` pizazz element with the `PzParticle.ember` particle type, then sets the width, height, shape, and distribution of that new emitter to the given arguments.
