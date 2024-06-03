@@ -120,3 +120,4 @@ For additional functionality with Emitter elements, see [Emitter Methods](https:
 <br><br>
 
 [Return to Top](#top)
+### Up Next: [Functions](https://github.com/AvioxArcade/Pizazz/wiki/Functions)
