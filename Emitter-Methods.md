@@ -44,7 +44,7 @@ Will also set the emitter shape and distribution if provided.
 >```gml
 > pz_fire.add_emitter(PzParticle.ember).size(20,20,ps_shape_ellipse,ps_distr_linear)
 >```
->The above example adds a new emitter to the existing `pz_fire` pizazz element (with the pizazz element's default emitter values for e.g. `size`, `location`, `shape`, and `distribution`). The new emitter is given the `PzParticle.ember` particle type, then sets the width, height, shape, and distribution of that new emitter to the given arguments, overriding the pizazz element's default values.
+>The above example adds a new emitter to the existing `pz_fire` pizazz element (with the pizazz element's default emitter values for e.g. `size`, `location`, `shape`, and `distribution`). The new emitter is given the `PzParticle.ember` particle type, then sets the width, height, shape, and distribution of that new emitter to the given arguments, instead of using the pizazz element's default values.
 
 
 
@@ -73,7 +73,7 @@ The optional `z` value is subtracted from the `y` to e.g. mimic height in a top-
 >```gml
 > pz_fire.add_emitter(PzParticle.ember).move(x,y)
 >```
->The above example adds a new emitter to the existing `pz_fire` pizazz element with the `PzParticle.ember` particle type, then moves it to the x, y location of the calling instance.
+>The above example adds a new emitter to the existing `pz_fire` pizazz element (with the pizazz element's default emitter values for e.g. `size`, `location`, `shape`, and `distribution`). The new emitter is given the `PzParticle.ember` particle type, then moves it to the x, y location of the calling instance, instead of using the pizazz element's default location.
 
 
 
@@ -109,7 +109,7 @@ a per-emitter basis if `resize_emitters` is set to true(default)
 >```gml
 > pz_fire.add_emitter(PzParticle.fire).line(x,y,x+100,y+50)
 >```
->The above example adds a new emitter to the existing `pz_fire` pizazz element with the `PzParticle.fire` particle type, then sets the emitter to emit in a line with the given start and end coordinates
+>The above example adds a new emitter to the existing `pz_fire` pizazz element (with the pizazz element's default emitter values for e.g. `size`, `location`, `shape`, and `distribution`). The new emitter is given the `PzParticle.fire` particle type, then sets the emitter to emit in a line with the given start and end coordinates, instead of using the pizazz element's default values.
 
 
 
