@@ -10,6 +10,7 @@ Ultimately, they work the same as the [Pizazz Methods](https://github.com/AvioxA
 - [.size(width, height, [ps_shape], [ps_distr])](#sizewidth-height-ps_shape-ps_distr)
 - [.move(x, y, [z])](#movex-y-z)
 - [.line(x1, y1, x2, y2, [ps_distr])](#linex1-y1-x2-y2-ps_distr)
+- [.offsets(xOff, yOff)](#offsetsxOff-yOff)
 ---
 
 
@@ -95,6 +96,34 @@ a per-emitter basis if `resize_emitters` is set to true(default)
 >```
 >The above example adds a new emitter to the existing `pz_fire` pizazz element with the `PzParticle.fire` particle type, then sets the emitter to emit in a line with the given start and end coordinates
 
+
+
+
+
+## ```.offsets(xOff, yOff)```
+
+| Argument           | Type | Description |
+| --- | --- | --- |
+xOff | Real | The x offset to apply to the emitter.
+yOff | Real | The y offset to apply to the emitter.
+
+Sets the x offset and y offset of the emitter to the given values. <br>
+If an argument is not provided, that offset is left unchanged.
+
+Until/unless the offsets are changed, any time the pizazz element or this emitter is moved, the emitter will be automatically be offset by the given amounts.
+
+**Returns**: emitter element (self)
+
+>#### Example
+>```gml
+>///create _event
+> pz_fire = create_pizazz(PzParticle.fire)
+> pz_fire.add_emitter(PzParticle.embers).offsets(0,-10)
+>
+>///step event
+> pz_fire.move(x,y) //because of the offset, the added `PzParticle.embers` emitter will move to (x, y-10)
+>```
+>The above example creates a pizazz element with a `PzParticle.fire` emitter, then adds a new emitter to the pizazz element with the `PzParticle.embers` particle type, then sets that emitter's (x, y) offset to the given values.<br>When the `pz_fire` pizazz element is moved, the `PzParticle.fire` emitter will move to `(x, y)` but the `PzParticle.embers` emitter will move to `(x, y-10)`
 
 
 
