@@ -66,17 +66,17 @@ The included (optional) `pizazz_particles` script is set up to use the enum `PzP
 >#### Example
 >```gml
 >var p = part_type_create();
->	part_type_shape(		p, pt_shape_smoke);
->	part_type_size(			p, 0.1, 0.20, -0.01, 0);
->	part_type_scale(		p, 1, 1);
->	part_type_orientation(	p, 0, 360, 0, 0, 0);
->	part_type_color3(		p, $000080, $0080ff, $00ffff);
->	part_type_alpha3(		p, 1, 1, 0.10);
->	part_type_blend(		p, 1);
->	part_type_life(			p, 40, 50);
->	part_type_speed(		p, 0.25, .4, -.01, 0);
->	part_type_direction(	p, 90, 90, 0, 0);
->	part_type_gravity(		p, 0.08, 90);
+>part_type_shape(p, pt_shape_smoke);
+>part_type_size(p, 0.1, 0.20, -0.01, 0);
+>part_type_scale(p, 1, 1);
+>part_type_orientation(p, 0, 360, 0, 0, 0);
+>part_type_color3(p, $000080, $0080ff, $00ffff);
+>part_type_alpha3(p, 1, 1, 0.10);
+>part_type_blend(p, 1);
+>part_type_life(p, 40, 50);
+>part_type_speed(p, 0.25, .4, -.01, 0);
+>part_type_direction(p, 90, 90, 0, 0);
+>part_type_gravity(p, 0.08, 90);
 >
 >pizazz_add_particle(p,PzParticle.fire);
 >```
