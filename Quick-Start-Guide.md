@@ -52,7 +52,7 @@ You can reference Pizazz particles using the included `PzParticle` enum found in
 Once you have some particles (or Particle System Assets) set up, a simple Pizazz element can be initiated and used like so:
 ```gml
 //initiate
-pz_fire = pizazz_create(PzParticle.fire,3);
+pz_fire = create_pizazz(PzParticle.fire,3);
 
 //stream
 pz_fire.move(x,y);
@@ -100,7 +100,7 @@ Another option for multiple emitters is to set an "emit factor" for each emitter
 Emit factors alter the amount of particles that each emitter will stream or burst, allowing you to still call `.stream()` or `.burst()` with varied particle amounts and the relative correct amount of each particle.
 
 ```gml
-pz_fire = pizazz_create(PzParticle.fire).emit_factor(1)
+pz_fire = create_pizazz(PzParticle.fire).emit_factor(1)
 pz_fire.add_emitter(PzParticle.fire_ember).emit_factor(.5)
 pz_fire.move(x,y).burst(12).finish();
 ```
