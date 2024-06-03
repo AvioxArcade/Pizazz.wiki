@@ -3,11 +3,11 @@
 The following methods can be called from the pizazz element. 
 Each method that returns the pizazz element can be chained together, as shown in the examples above.
 
- - [.add_emitter(PzParticle,[emit_default])](#add_emitterpzparticlepemit_default)
- - [.size()](https://github.com/AvioxArcade/Pizazz/wiki/Pizazz-Methods#sizewidthheightps_shapeps_distrresize_emitters)
+ - [.add_emitter(PzParticle, [emit_default])](#add_emitterpzparticlepemit_default)
+ - [.size(width, height, [ps_shape], [ps_distr], [resize_emitters])](https://github.com/AvioxArcade/Pizazz/wiki/Pizazz-Methods#sizewidthheightps_shapeps_distrresize_emitters)
 
 ---
-### ```.add_emitter(PzParticle,[emit_default])```
+### ```.add_emitter(PzParticle, [emit_default])```
 
 | Argument           | Type | Description |
 | --- | --- | --- |
@@ -30,7 +30,7 @@ for separate burst and stream emit defaults, you can call `.emit_defaults()` fro
 
 ---
 
-### ```.size(width,height,[ps_shape],[ps_distr],[resize_emitters])```
+### ```.size(width, height, [ps_shape], [ps_distr], [resize_emitters])```
 
 | Argument           | Type | Description |
 | --- | --- | --- |
