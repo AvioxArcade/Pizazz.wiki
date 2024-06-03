@@ -2,7 +2,7 @@
 
 # Emitter Methods
 
-These methods can be used to modify emitter elements returned from `.add_emitter()`, `.get_emitter_ind()`, and `.get_part_emitter()` found in [Pizazz Methods](https://github.com/AvioxArcade/Pizazz/wiki/Pizazz-Methods).<br><br>
+These methods can be used to modify emitter elements returned from the `.add_emitter()`, `.get_emitter_ind()`, and `.get_part_emitter()` Pizazz Methods.<br><br>
 Ultimately, they work the same as the [Pizazz Methods](https://github.com/AvioxArcade/Pizazz/wiki/Pizazz-Methods) with the same name, but are intended to change just one emitter rather than the whole pizzaz element / all its emitters.
 
 
