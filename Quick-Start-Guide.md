@@ -1,3 +1,5 @@
+### <a id="top"></a>
+
 [Return to Wiki Homepage](https://github.com/AvioxArcade/Pizazz/wiki)
 
 ### Quick Start Guide Contents:
@@ -117,4 +119,4 @@ This is true weather or not you are using emit defaults or emit factors, so an e
 For additional functionality with Emitter elements, see [Emitter Methods](https://github.com/AvioxArcade/Pizazz/wiki/Emitter-Methods).
 <br><br>
 
-[Return to Top](https://github.com/AvioxArcade/Pizazz/wiki/Quick-Start-Guide/)
+[Return to Top](#top)
