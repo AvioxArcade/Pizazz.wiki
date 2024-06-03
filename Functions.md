@@ -26,4 +26,4 @@ Optionally, you can provide the particle to be used for the first emitter (will 
 >```gml
 >pz_fire = create_pizazz(ps_fire).move(x,y).stream();
 >```
->The above example creates a new pizazz element, imports all emitters and stream amounts from the `ps_fire` Particle System Asset, moves it to the calling instance's location, starts streaming at those values, then stores the pizazz element in the `pz_fire` variable for future use.
+>The above example creates a new pizazz element, imports all emitters and stream amounts from the `ps_fire` Particle System Asset, moves it to the calling instance's location, starts streaming at the default amounts in the Asset, then stores the pizazz element in the `pz_fire` variable for future reference.
