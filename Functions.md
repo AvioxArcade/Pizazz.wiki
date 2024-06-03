@@ -78,6 +78,6 @@ The included (optional) `pizazz_particles` script is set up to use the enum `PzP
 >part_type_direction(p, 90, 90, 0, 0);
 >part_type_gravity(p, 0.08, 90);
 >
->pizazz_add_particle(p,PzParticle.fire);
+>pizazz_add_particle(p, PzParticle.fire);
 >```
 >The above example creates a particle type with the given parameters, then stores a reference to it in the pizazz system with the given key `PzParticle.fire`
