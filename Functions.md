@@ -19,7 +19,7 @@ These functions can be used globally to set up and greate Pizazz Elements.
 
 Creates a new pizazz element struct. 
 
-Optionally, you can provide the particle to be used for the first emitter (will not be created unless provided) and its burst and stream emit defaults (set to the `__pizazz_emit_default` macro in `pizazz_config` if not provided).
+Optionally, you can provide the pizazz particle key to be used for the first emitter (will not be created unless provided) and its burst and stream emit defaults (set to the `__pizazz_emit_default` macro in `pizazz_config` if not provided).
 
 **NOTE** -- If a **Particle System Asset** is provided for the first argument, it will import the entire Particle System for immediate use (**including** all emitters & stream amounts, and the system x and y origin).
 
