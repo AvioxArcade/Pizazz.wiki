@@ -347,7 +347,7 @@ NOTE - each emitter is designed to either use an `emit default` OR an `emit fact
 ---
 <br>
 
-## ```.change_particle(key)```
+## ```.change_particle(particle_key)```
 | Argument  | Type | Description |
 | --- | --- | --- |
 particle_key | pizazz particle key (integer OR string) | the key to the new pizazz particle to be used.
