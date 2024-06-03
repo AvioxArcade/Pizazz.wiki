@@ -13,10 +13,14 @@ Ultimately, they work the same as the [Pizazz Methods](https://github.com/AvioxA
 - [.offsets(xOff, yOff)](#offsetsxOff-yOff)
 - [.burst()]()
 - [.stream()]()
+
+
+
+
+<br>
+
 ---
-
-
-
+<br>
 
 ## ```.size(width, height, [ps_shape], [ps_distr])```
 
@@ -44,6 +48,10 @@ Will also set the emitter shape and distribution if provided.
 
 
 
+<br>
+
+---
+<br>
 
 ## ```.move(x, y, [z])```
 
@@ -69,6 +77,10 @@ The optional `z` value is subtracted from the `y` to e.g. mimic height in a top-
 
 
 
+<br>
+
+---
+<br>
 
 ## ```.line(x1, y1, x2, y2, [ps_distr])```
 
@@ -100,7 +112,10 @@ a per-emitter basis if `resize_emitters` is set to true(default)
 
 
 
+<br>
 
+---
+<br>
 
 ## ```.offsets(xOff, yOff)```
 
@@ -124,6 +139,37 @@ Until/unless the offsets are changed, any time the pizazz element or this emitte
 >```
 >The above example creates a pizazz element with a `PzParticle.fire` emitter, then adds a new emitter to the pizazz element with the `PzParticle.embers` particle type, then sets that emitter's (x, y) offset to the given values. It then moves the pizazz element to the calling instance's locaiton and begins streaming from both emitters at `1` particle per frame.<br>When the `pz_fire` pizazz element is moved, the `PzParticle.fire` emitter will move to `(x, y)` but the `PzParticle.embers` emitter will move to `(x, y-10)`
 
+
+
+
+
+<br>
+
+---
+<br>
+
+## ```.burst([amount])```
+
+| Argument  | Type | Description |
+| --- | --- | --- |
+[amount] | Real | (optional) The number of particles to burst from the emitter.
+
+Bursts particles from the emitter.<br>
+If no amount is provided, the emitter will attempt to burst the amount of particles set by `.emit_defaults()` or during emitter creation.<br>
+If an amount argument is provided, the `emit default` will be ignored and the emitter will burst the given amount, adjusted by the `emit factor` (if set)
+
+
+If a real number between 0 and 1 is provided (or calculated from the `emit factor`), it will be converted to the appropriate negative number supported by particle systems, in which case the emitter will produce particles based on random chance. For example, if you have the amount set to .5, it will be converted to -2, and there will be a 1:2 chance that a particle will be produced.
+
+
+**Returns**: emitter element (self)
+
+>#### Example
+>```gml
+> pz_fire_embers = pz_fire.add_emitter(PzParticle.embers)
+> pz_fire_embers.burst(10)
+>```
+>The above example adds a new emitter to an existing `pz_fire` pizazz element and assigns a reference of that pizazz emitter element to `pz_fire_embers`. It then bursts `10` particles from that emitter only.
 
 
 [Return to Top](#top)
