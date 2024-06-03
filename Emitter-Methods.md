@@ -13,7 +13,7 @@ Ultimately, they work the same as the [Pizazz Methods](https://github.com/AvioxA
 - [.offsets(xOff, yOff)](#offsetsxOff-yOff)
 - [.burst([amount])](#burstamount)
 - [.stream([amount])](#streamamount)
-- [.pause_resume()](#pauseresume)
+- [.pause_resume()](#pause_resume)
 
 
 
