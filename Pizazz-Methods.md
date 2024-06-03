@@ -18,12 +18,12 @@ Methods that return the pizazz element or an emitter element can be chained toge
 
 | Argument           | Type | Description |
 | --- | --- | --- |
-| `key` | integer OR string  | the Pizazz Particle key that references the desired particle type |
+| `key` | enum, integer OR string  | the Pizazz Particle key that references the desired particle type |
 | `[emit_default]` | real     | (optional) the default amount of particles the emitter should burst or stream |
 
 Adds an emitter to the pizazz element at the default values set in `pizazz_config`. <br>
 
-The `key` passed in should be the same key your provided when calling `pizazz_add_particle` when setting up pizazz particles.
+The `key` passed in should be the same key your provided when calling [`pizazz_add_particle()`](https://github.com/AvioxArcade/Pizazz/wiki/Functions#pizazz_add_particleparticle_id-key) when setting up pizazz particles.
 
 Optionally, you can pass in a custom `emit default` which will set both the
 burst default and stream default values for use with `.stream()` and `.burst()` without any arguments.
