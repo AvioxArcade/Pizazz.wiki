@@ -16,7 +16,7 @@ Ultimately, they work the same as the [Pizazz Methods](https://github.com/AvioxA
 - [.pause_resume()](#pause_resume)
 - [.emit_defaults([burst_amount], [stream_amount])](#emit_defaultsburst_amount-stream_amount)
 - [.emit_factor([amount])](#emit_factoramount)
-- [.change_particle(key)](#change_particlekey)
+- [.change_particle(particle_key)](#change_particleparticle_key)
 
 
 
@@ -350,11 +350,11 @@ NOTE - each emitter is designed to either use an `emit default` OR an `emit fact
 ## ```.change_particle(key)```
 | Argument  | Type | Description |
 | --- | --- | --- |
-key | pizazz particle key (integer OR string) | the key to the new pizazz particle to be used.
+particle_key | pizazz particle key (integer OR string) | the key to the new pizazz particle to be used.
 
 Changes the particle type of the emitter. 
 
-If the `key` value cannot be found, no change will be made. (an error will be logged as a debug message)
+If the `particle_key` value cannot be found, no change will be made. (an error will be logged as a debug message)
 
 **Returns**: emitter element (self)
 
