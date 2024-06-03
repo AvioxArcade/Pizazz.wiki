@@ -37,7 +37,7 @@ You can reference Pizazz particles using the included `PzParticle` enum found in
 
 ## Creating and Using Your First Pizazz Element
 
-Once you have some particles set up, a simple Pizazz element can be initiated and used like so:
+Once you have some particles (or Particle System Assets) set up, a simple Pizazz element can be initiated and used like so:
 ```gml
 //initiate
 pz_fire = pizazz_create(PzParticle.fire,3);
