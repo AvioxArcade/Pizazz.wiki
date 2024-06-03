@@ -1,7 +1,7 @@
 ## Function List
-- [pizazz_create()](https://github.com/AvioxArcade/Pizazz/wiki/Functions#pizazz_createpzparticlep-emit_default)
-- [pizazz_exists()](https://github.com/AvioxArcade/Pizazz/wiki/Functions#pizazz_existspizazz_element)
-- [pizazz_add_particle()](https://github.com/AvioxArcade/Pizazz/wiki/Functions#pizazz_add_particleparticle_id-key)
+- [pizazz_create([PzParticle_or_Asset], [emit_default])](https://github.com/AvioxArcade/Pizazz/wiki/Functions#pizazz_createpzparticlep-emit_default)
+- [pizazz_exists(pizazz_element)](https://github.com/AvioxArcade/Pizazz/wiki/Functions#pizazz_existspizazz_element)
+- [pizazz_add_particle(particle_id, key)](https://github.com/AvioxArcade/Pizazz/wiki/Functions#pizazz_add_particleparticle_id-key)
 ---
 ## ```pizazz_create([PzParticle_or_Asset], [emit_default])```
 
