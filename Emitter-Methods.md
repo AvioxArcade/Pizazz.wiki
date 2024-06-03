@@ -154,12 +154,14 @@ Until/unless the offsets are changed, any time the pizazz element or this emitte
 | --- | --- | --- |
 [amount] | Real | (optional) The number of particles to burst from the emitter.
 
-Bursts particles from the emitter.<br>
-If no amount is provided, the emitter will attempt to burst the amount of particles set by `.emit_defaults()` or during emitter creation.<br>
-If an amount argument is provided, the `emit default` will be ignored and the emitter will burst the given amount, adjusted by the `emit factor` (if set)
+Bursts particles from the emitter.
 
 
-If a real number between 0 and 1 is provided (or calculated from the `emit factor`), it will be converted to the appropriate negative number supported by particle systems, in which case the emitter will produce particles based on random chance. For example, if you have the amount set to .5, it will be converted to -2, and there will be a 1:2 chance that a particle will be produced.
+If **no amount** is provided, the emitter will attempt to burst the amount of particles set by `.emit_defaults()` or during emitter creation.<br>
+If an amount argument **is provided,** the `emit default` will be ignored and the emitter will burst the given amount, adjusted by the `emit factor` (if set)
+
+
+If a real number between 0 and 1 is provided (or calculated from the `emit factor`), it will be converted to the appropriate negative number supported by particle systems, in which case the emitter will produce particles based on random chance. For example, if you have the amount set to .5, it will be converted to -2, which means there is a 1:2 chance that a particle will be produced.
 
 
 **Returns**: emitter element (self)
