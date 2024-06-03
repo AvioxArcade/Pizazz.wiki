@@ -18,7 +18,7 @@ Methods that return the pizazz element or an emitter element can be chained toge
 
 | Argument           | Type | Description |
 | --- | --- | --- |
-| `key` | enum, integer OR string  | the Pizazz Particle key that references the desired particle type |
+| `key` | integer OR string  | the Pizazz Particle key that references the desired particle type |
 | `[emit_default]` | real     | (optional) the default amount of particles the emitter should burst or stream |
 
 Adds an emitter to the pizazz element at the default values set in `pizazz_config`. <br>
