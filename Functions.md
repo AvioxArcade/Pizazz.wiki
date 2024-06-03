@@ -1,6 +1,6 @@
 ## Function List
 - [pizazz_create()](https://github.com/AvioxArcade/Pizazz/wiki/Functions#pizazz_createpzparticlep-emit_default)
-- [pizazz_exists()]
+- [pizazz_exists()](https://github.com/AvioxArcade/Pizazz/wiki/Functions#pizazz_exists(pizazz_element))
 
 ### ```pizazz_create([PzParticle_or_Asset], [emit_default])```
 ---
