@@ -11,7 +11,7 @@ The documentation is intended to be as beginner-friendly as possible, but if cer
 
 ## Setup
 
-First, download the Pizazz .yyp file and import it into your project using the `Tools` | `Import Local Package` option from the toolbar.
+First, [download the Pizazz .yyp file](https://github.com/AvioxArcade/Pizazz/releases) and import it into your project using the `Tools` | `Import Local Package` option from the toolbar.
 
 There are two scripts included in **Pizazz** that you can use for doing some setup: 
  - `pizazz_config.gml` - stores configuration data you can tweak to your liking
