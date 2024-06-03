@@ -8,20 +8,28 @@ Methods that return the pizazz element or an emitter element can be chained toge
  - [.add_emitter(PzParticle, [emit_default])](#add_emitterpzparticlepemit_default)
  - [.size(width, height, [ps_shape], [ps_distr], [resize_emitters])](https://github.com/AvioxArcade/Pizazz/wiki/Pizazz-Methods#sizewidthheightps_shapeps_distrresize_emitters)
 
+<br>
+
 ---
+
+<br>
+
 ### ```.add_emitter(PzParticle, [emit_default])```
 
 | Argument           | Type | Description |
 | --- | --- | --- |
-| `PzParticle` | integer OR string  | the Pizazz Particle key that references the desired particle type |
+| `key` | integer OR string  | the Pizazz Particle key that references the desired particle type |
 | `[emit_default]` | real     | (optional) the default amount of particles the emitter should burst or stream |
 
-Adds an emitter to the pizazz struct at the default values set in `pizazz_config`. 
-Optionally, you can pass in a custom emit default which will set both the
-burst default and stream default values for use with `.stream()` and `.burst()` without any arguments.
-for separate burst and stream emit defaults, you can call `.emit_defaults()` from the emitter struct
+Adds an emitter to the pizazz element at the default values set in `pizazz_config`. <br>
 
-**Returns**: a new emitter element (struct, instance of `__emitter_element`)
+The `key` passed in should be the same key your provided when calling `pizazz_add_particle` when setting up pizazz particles.
+
+Optionally, you can pass in a custom `emit default` which will set both the
+burst default and stream default values for use with `.stream()` and `.burst()` without any arguments.
+for separate burst and stream emit defaults, you can call `.emit_defaults()` from the the emitter element
+
+**Returns**: new emitter element (struct, instance of `__emitter_element`)
 
 >#### Example
 >```gml
@@ -30,7 +38,14 @@ for separate burst and stream emit defaults, you can call `.emit_defaults()` fro
 >```
 >The above example creates a new pizazz element and stores it in `pz_fire`, then uses the `.add_emitter()` method to add a new emitter with the `PzPzarticle.fire` particle to the pizazz element.
 
+<br>
+
+[Return to Top](#top)
+<br>
+
 ---
+
+<br>
 
 ### ```.size(width, height, [ps_shape], [ps_distr], [resize_emitters])```
 
@@ -45,13 +60,18 @@ for separate burst and stream emit defaults, you can call `.emit_defaults()` fro
 Set the default emitter size and shape for this pizazz element. If `resize_emitters` is `true` (default), also resizes all existing emitters to the
 given width and height, and shape and distribution if provided.
 
-**Returns**: pizazz element (self) (struct, instance of `__emitter_element`)
+**Returns**: pizazz element (self) (struct, instance of `__pizazz_element`)
 
 >#### Example
 >```gml
 >pz_fire = create_pizazz(PzParticle.fire).size(20, 10, ps_shape_ellipse, ps_distr_gaussian);
 >```
 >The above example creates a new pizazz element with an emitter that uses the `PzParticle.fire` particle, sets the size all element emitters to a width of `20`, a height of `10`, a emitter shape of `ps_shape_ellipse`, and emitter distrobution of `ps_distr_gaussian` and stores the pizazz element in `pz_fire`.
+
+<br>
+
+[Return to Top](#top)
+<br>
 
 ---
 
