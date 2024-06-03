@@ -15,6 +15,7 @@ Ultimately, they work the same as the [Pizazz Methods](https://github.com/AvioxA
 - [.stream([amount])](#streamamount)
 - [.pause_resume()](#pause_resume)
 - [.emit_defaults([burst_amount], [stream_amount])](#emit_defaultsburst_amount-stream_amount)
+- [.emit_factor([amount])](#emit_factoramount)
 
 
 
@@ -288,9 +289,46 @@ NOTE - each emitter is designed to either use an `emit default` OR an `emit fact
 > ///elsewhere
 > pz_rain.stream(); //this will stream 10 rain particles and 2 hail particles per frame
 > pz_rain_hail.burst(); //this will burst 5 hail particles
-> pz_rain_hail.stream(); //this will stream 2 hail particles only
+> pz_rain_hail.stream(); //this will stream 2 hail particles per frame
 >```
 >The above example creates a new pizazz element with a `PzParticle.rain` emitter and sets the default burst and stream amounts to `10` (which is also applied to the `PzParticle.rain` emitter). The pizazz element is stored in `pz_rain`.<br>
 >Then a new emitter is added to the pizazz element (with the pizazz element's default emitter values). The new emitter is given the `PzParticle.hail` particle type and has the `burst default` set to 5 and the `stream default` set to 2, instead of using the `10` set in the pizazz element previously.
+
+
+
+
+
+
+
+
+
+<br>
+
+---
+<br>
+
+## ```.emit_factor([amount])```
+| Argument  | Type | Description |
+| --- | --- | --- |
+[amount] | Real | (optional) The factor to multiply `.stream()`/`.burst()` calls by
+
+Sets the emitter's `emit factor`, which scales its output amount by the given value.
+
+`Emit Factors` are intended to be used when a pizazz element has multiple emitters, and you want one emitter to stream/burst fewer particles without separate `.stream()` or `.burst()` calls
+
+If an argument is not provided, the emit factor will be reset/disabled. 
+
+NOTE - each emitter is designed to either use an `emit default` OR an `emit factor`,  not both. When calling this, any previously set `emit defaults` will be overridden.
+
+**Returns**: emitter element (self)
+
+>#### Example
+>```gml
+>pz_fire = create_pizazz(PzParticle.fire)
+>pz_fire.add_emitter(PzParticle.fire_ember).emit_factor(.5)
+>pz_fire.stream(12);
+>```
+>The above example creates a pizazz element with two emitters: a `PzParticle.fire` emitter with the default `emit factor` of `1` and a `PzParticle.fire_ember` emitter with an `emit factor` of `0.5`.<br>
+>Then, when streaming the pizazz element, `12` particles are streamed from the `PzParticle.fire` emitter and `6` particles from the `PzParticle.fire_ember` emitter (`12 * .5 = 6`)
 
 [Return to Top](#top)
