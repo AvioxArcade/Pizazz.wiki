@@ -16,8 +16,14 @@ Optionally, you can provide the particle to be used for the first emitter (will 
 
 **Returns**: a pizazz element (struct, instance of `__pizazz_element`)
 
->#### Example
+>#### Example 1 (Pizazz Particle Key)
 >```gml
 >pz_fire = create_pizazz(PzParticle.fire, 5);
 >```
 >The above example creates a new pizazz element, adds a new emitter with the `PzPzarticle.fire` particle, and gives it a emit default of 5, then stores the pizazz element in the `pz_fire` variable for future use.
+
+>#### Example 2 (Particle System Asset)
+>```gml
+>pz_fire = create_pizazz(ps_fire).move(x,y).stream();
+>```
+>The above example creates a new pizazz element, imports all emitters and stream amounts from the `ps_fire` Particle System Asset, moves it to the calling instance's location, starts streaming at those values, then stores the pizazz element in the `pz_fire` variable for future use.
