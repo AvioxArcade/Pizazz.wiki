@@ -5,7 +5,7 @@
 ---
 | Argument           | Type | Description |
 | --- | --- | --- |
-| `[PzParticle.p]` | integer  | (optional) the `PzParticle` enumeration that references the desired particle |
+| `[PzParticle_or_Ref]` | integer or asset reference  | (optional) the `PzParticle` enumeration that references the desired particle |
 | `[emit_default]` | real     | (optional) the default amount of particles the emitter should burst or stream |
 
 Creates a new pizazz element struct. 
