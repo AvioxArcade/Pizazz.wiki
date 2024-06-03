@@ -40,6 +40,15 @@ Used to check if the given pizazz element exists.
 
 **Returns**: Boolean
 
+>#### Example
+>```gml
+>if pizazz_exists(pz_fire) {
+>    pz_fire.destroy();
+>    pz_fire = undefined;
+>}
+>```
+>The above example checks to verify the given pizazz element exists, and if so, destroys it and resets the reference to it to prevent mis-referencing it later.
+
 ---
 ## ```pizazz_add_particle(particle_id, key)```
 
@@ -53,3 +62,22 @@ Adds a particle type to the pizazz system that can be referenced by the provided
 The included (optional) `pizazz_particles` script is set up to use the enum `PzParticle` for pizazz particle keys, but strings may be used instead if preferred.
 
 **Returns**: N/A
+
+>#### Example
+>```gml
+>var p = part_type_create();
+>	part_type_shape(		p, pt_shape_smoke);
+>	part_type_size(			p, 0.1, 0.20, -0.01, 0);
+>	part_type_scale(		p, 1, 1);
+>	part_type_orientation(	p, 0, 360, 0, 0, 0);
+>	part_type_color3(		p, $000080, $0080ff, $00ffff);
+>	part_type_alpha3(		p, 1, 1, 0.10);
+>	part_type_blend(		p, 1);
+>	part_type_life(			p, 40, 50);
+>	part_type_speed(		p, 0.25, .4, -.01, 0);
+>	part_type_direction(	p, 90, 90, 0, 0);
+>	part_type_gravity(		p, 0.08, 90);
+>
+>pizazz_add_particle(p,PzParticle.fire);
+>```
+>The above example creates a particle type with the given parameters, then stores a reference to it in the pizazz system with the given key `PzParticle.fire`
