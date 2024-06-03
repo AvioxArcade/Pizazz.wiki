@@ -2,7 +2,7 @@ These methods can be used to modify emitter elements returned from `.add_emitter
 
 
 ## Function List
-- [.size()](https://github.com/AvioxArcade/Pizazz/wiki/Emitter-Methods/sizew-h-shape-distribution)
+- [.size()](https://github.com/AvioxArcade/Pizazz/wiki/Emitter-Methods#sizew-h-shape-distribution
 ---
 ## ```.size(w, h, [shape], [distribution])```
 
