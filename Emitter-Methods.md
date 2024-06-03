@@ -329,6 +329,6 @@ NOTE - each emitter is designed to either use an `emit default` OR an `emit fact
 >pz_fire.stream(12);
 >```
 >The above example creates a pizazz element with two emitters: a `PzParticle.fire` emitter with the default `emit factor` of `1` and a `PzParticle.fire_ember` emitter with an `emit factor` of `0.5`.<br>
->Then, when streaming the pizazz element, `12` particles are streamed from the `PzParticle.fire` emitter and `6` particles from the `PzParticle.fire_ember` emitter (`12 * .5 = 6`)
+>Then, when streaming the pizazz element, `12` particles are streamed from the `PzParticle.fire` emitter and `6` particles (`12` * `0.5`) from the `PzParticle.fire_ember` emitter.
 
 [Return to Top](#top)
