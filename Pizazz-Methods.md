@@ -3,15 +3,15 @@
 The following methods can be called from the pizazz element. 
 Each method that returns the pizazz element can be chained together, as shown in the examples above.
 
- - [.add_emitter()](#add_emitterpzparticlepemit_default)
+ - [.add_emitter(PzParticle,[emit_default])](#add_emitterpzparticlepemit_default)
  - [.size()](https://github.com/AvioxArcade/Pizazz/wiki/Pizazz-Methods#sizewidthheightps_shapeps_distrresize_emitters)
 
 ---
-### ```.add_emitter(PzParticle.p,[emit_default])```
+### ```.add_emitter(PzParticle,[emit_default])```
 
 | Argument           | Type | Description |
 | --- | --- | --- |
-| `PzParticle.p` | integer  | the `PzParticle` enumeration that references the desired particle |
+| `PzParticle` | integer OR string  | the Pizazz Particle key that references the desired particle type |
 | `[emit_default]` | real     | (optional) the default amount of particles the emitter should burst or stream |
 
 Adds an emitter to the pizazz struct at the default values set in `pizazz_config`. 
