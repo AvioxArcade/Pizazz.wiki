@@ -1,5 +1,9 @@
 ### <a id="top"></a>
 
+# Pizazz Functions
+
+These functions can be used globally to set up and greate Pizazz Elements.
+
 
 ## Function List
 - [pizazz_create([PzParticle_or_Asset], [emit_default])](https://github.com/AvioxArcade/Pizazz/wiki/Functions#pizazz_createpzparticlep-emit_default)
