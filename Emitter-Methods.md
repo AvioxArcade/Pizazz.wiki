@@ -7,16 +7,18 @@ By default, they work the same as the [Pizazz Methods](https://github.com/AvioxA
 
 
 ## Function List
-- [.size()](https://github.com/AvioxArcade/Pizazz/wiki/Emitter-Methods#sizew-h-shape-distribution)
+- [.size(width, height, [ps_shape], [ps_distr])](https://github.com/AvioxArcade/Pizazz/wiki/Emitter-Methods#sizew-h-shape-distribution)
+- [.move()]()
+- [.line()]()
 ---
-## ```.size(width, height, [shape], [distribution])```
+## ```.size(width, height, [ps_shape], [ps_distr])```
 
 | Argument           | Type | Description |
 | --- | --- | --- |
 | `width` | real  | the desired width of the emitter |
 | `height` | real  | the desired width of the emitter |
-| `[shape]` | ps_shape_ const | (optional) the desired shape of the emitter |
-| `[distribution]` | ps_distr_ const | (optional) the desired distribution of the emitter |
+| `[ps_shape]` | ps_shape_ const | (optional) the desired shape of the emitter |
+| `[ps_distr]` | ps_distr_ const | (optional) the desired distribution of the emitter |
 
 Resizes the current emitter to the given width and height.
 Will also set the emitter shape and distribution if provided. 
