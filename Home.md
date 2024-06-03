@@ -1,3 +1,5 @@
+### <a id="top"></a>
+
 # ✨ Pizazz ✨
 
 Welcome to Pizazz!
@@ -53,5 +55,5 @@ create_pizazz(PzParticle.fire).move(x,y).burst(10).finish();
 
 For more information on using Pizazz, please check out the rest of the Wiki.
 
-[Return to Top](https://github.com/AvioxArcade/Pizazz/wiki/Home#-pizazz-)
+[Return to Top](#top)
 ### Up Next: [Quick Start Guide](https://github.com/AvioxArcade/Pizazz/wiki/Quick-Start-Guide)
