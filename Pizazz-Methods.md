@@ -66,7 +66,7 @@ given width and height, and shape and distribution if provided.
 >```gml
 >pz_fire = create_pizazz(PzParticle.fire).size(20, 10, ps_shape_ellipse, ps_distr_gaussian);
 >```
->The above example creates a new pizazz element with an emitter that uses the `PzParticle.fire` particle, sets the size all element emitters to a width of `20`, a height of `10`, a emitter shape of `ps_shape_ellipse`, and emitter distrobution of `ps_distr_gaussian` and stores the pizazz element in `pz_fire`.
+>The above example creates a new pizazz element with an emitter that uses the `PzParticle.fire` particle, sets the size all element emitters to a width of `20`, a height of `10`, a emitter shape of `ps_shape_ellipse`, and emitter distribution of `ps_distr_gaussian` and stores a reference to the pizazz element in `pz_fire`.
 
 <br>
 
