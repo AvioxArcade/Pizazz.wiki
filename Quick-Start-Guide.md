@@ -5,7 +5,14 @@
  - [Creating Your First Pizazz Element](#Creating-and-Using-Your-First-Pizazz-Element)
  - [Using Multiple Emitters](#Using-Multiple-Emitters)
 
+## Before you Start
+This Library is designed with the assumption you already understand and know how to use [Gamemaker's Particle Systems](https://manual.gamemaker.io/monthly/en/#t=The_Asset_Editors%2FParticle_Systems.htm).<br>
+The documentation is intended to be as beginner-friendly as possible, but if certain aspects of the Library don't make sense, it my help to read the related [GameMaker Documentation](https://manual.gamemaker.io/monthly/en/#t=GameMaker_Language%2FGML_Reference%2FDrawing%2FParticles%2FParticle_Systems%2FParticle_Systems.htm).
+
 ## Setup
+
+First, download the Pizazz .yyp file and import it into your project using the `Tools` | `Import Local Package` option from the toolbar.
+
 There are two scripts included in **Pizazz** that you can use for doing some setup: 
  - `pizazz_config.gml` - stores configuration data you can tweak to your liking
  - `pizazz_particles.gml` - contains some optional example particles to get you started. (this script isn't required)
