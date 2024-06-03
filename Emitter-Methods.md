@@ -138,7 +138,9 @@ Until/unless the offsets are changed, any time the pizazz element or this emitte
 > pz_fire.add_emitter(PzParticle.embers).offsets(0,-10)
 > pz_fire.move(x,y).stream(1);  //because of the offset, the `PzParticle.embers` emitter will move to (x, y-10)
 >```
->The above example creates a pizazz element with a `PzParticle.fire` emitter, then adds a new emitter to the pizazz element with the `PzParticle.embers` particle type, then sets that emitter's (x, y) offset to the given values. It then moves the pizazz element to the calling instance's locaiton and begins streaming from both emitters at `1` particle per frame.<br>When the `pz_fire` pizazz element is moved, the `PzParticle.fire` emitter will move to `(x, y)` but the `PzParticle.embers` emitter will move to `(x, y-10)`
+>The above example creates a pizazz element with a `PzParticle.fire` emitter (using the default values set in the `pizazz_config` script).<br>
+>A new emitter is created (using the same default values) and is added to the pizazz element with the `PzParticle.embers` particle type, and sets that emitter's (x, y) offset to the given values.<br>
+>It then moves the pizazz element (also moving both emitters) to the calling instance's location and begins streaming from both emitters at `1` particle per frame.<br>When the `pz_fire` pizazz element is moved, the `PzParticle.fire` emitter will move to `(x, y)` but the `PzParticle.embers` emitter will move to `(x, y-10)`
 
 
 
@@ -172,7 +174,7 @@ If a real number between 0 and 1 is provided (or calculated from the `emit facto
 > pz_fire_embers = pz_fire.add_emitter(PzParticle.embers)
 > pz_fire_embers.burst(10)
 >```
->The above example adds a new emitter to an existing `pz_fire` pizazz element and assigns a reference of that pizazz emitter element to `pz_fire_embers`. It then bursts `10` particles from that emitter only.
+>The above example adds a new emitter to an existing `pz_fire` pizazz element (with the pizazz element's default emitter values for e.g. `size`, `location`, `shape`, and `distribution`) and assigns a reference of that **emitter** element to `pz_fire_embers`. It then bursts `10` particles from that emitter only.
 
 
 
@@ -210,7 +212,7 @@ If a real number between 0 and 1 is provided (or calculated from the `emit facto
 >```gml
 > pz_fire.add_emitter(PzParticle.embers,10).stream();
 >```
->The above example adds a new emitter to an existing `pz_fire` pizazz element with the pizazz element's default emitter values for size, shape, location, and distribution. The new emitter is given `PzParticle.embers` particle type and has the `emit default` set to `10`, then starts streaming `10` particles per frame on that newly added emitter.
+>The above example adds a new emitter to an existing `pz_fire` pizazz element (with the pizazz element's default emitter values for e.g. `size`, `location`, `shape`, and `distribution`). The new emitter is given `PzParticle.embers` particle type and has the `emit default` set to `10`, then starts streaming `10` particles per frame on that newly added emitter.
 
 
 
