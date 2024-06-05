@@ -10,6 +10,7 @@ Methods that return the pizazz element or an emitter element can be chained toge
 
  - [.add_emitter(particle_key, [emit_default])](#[add_emitterparticle_keypemit_default](#add_emitterparticle_key-emit_default))
  - [.size(width, height, [ps_shape], [ps_distr], [resize_emitters])](https://github.com/AvioxArcade/Pizazz/wiki/Pizazz-Methods#sizewidthheightps_shapeps_distrresize_emitters)
+ - [.move(x, y, [z], [update_emitters], [update_depth])](#movex-y-z-update_emitters-update_depth)
  - ... [the rest of the methods](#To-Be-Updated) (not yet formatted)
 
 <br>
@@ -78,6 +79,68 @@ given width and height, and shape and distribution if provided.
 <br>
 
 ---
+
+<br>
+
+### ```.size(width, height, [ps_shape], [ps_distr], [resize_emitters])```
+
+| Argument           | Type | Description |
+| --- | --- | --- |
+| `width` | integer  | the default width in pixels to apply to emitters in this pizazz element |
+| `height` | integer     | the default height in pixels  to apply to emitters in this pizazz element |
+| `[ps_shape]` | constant | (optional) the default `ps_shape_` constant shape type to apply to emitters in this pizazz element. Defaults to `__pizazz_default_em_shape` macro set in `pizazz_config`. |
+| `[ps_distr]` | constant | (optional) the default `ps_distr_` constant distribution type to apply to emitters in this pizazz element. Defaults to `__pizazz_default_em_distr` macro set in `pizazz_config`. |
+| `[resize_emitters]` | bool | (optional) if all existing emitters should be immediately resized (`true`) or if only default values should be set for future emitters (`false`). Defaults to `true`.|
+
+Set the default emitter size and shape for this pizazz element. If `resize_emitters` is `true` (default), also resizes all existing emitters to the
+given width and height, and shape and distribution if provided.
+
+**Returns**: pizazz element (self) (struct, instance of `__pizazz_element`)
+
+>#### Example
+>```gml
+>pz_fire = create_pizazz(PzParticle.fire).size(20, 10, ps_shape_ellipse, ps_distr_gaussian);
+>```
+>The above example creates a new pizazz element with an emitter that uses the `PzParticle.fire` particle, sets the size all element emitters to a width of `20`, a height of `10`, a emitter shape of `ps_shape_ellipse`, and emitter distribution of `ps_distr_gaussian` and stores a reference to the pizazz element in `pz_fire`.
+
+<br>
+
+[Return to Top](#top)
+<br>
+
+---
+<br>
+
+### ```.move(x, y, [z], [update_emitters], [update_depth])```
+
+| Argument           | Type | Description |
+| --- | --- | --- |
+| `x` | real  | the desired x (center) of the system |
+| `y` | real  | the desired y (center) of the system |
+| `[z]` | real | (optional) the desired z or height of the system |
+| `[update_emitters]` | boolean | (optional) if this call should also update the location of all system emitters (default = `true`) |
+| `[update_depth]` | boolean | (optional) if this call should also update the depth of the particle system (default = `true`) |
+
+Sets the particle system's default position to the given values. <br>
+The optional `z` value is subtracted from the `y` to e.g. mimic height in a top-down 2D game.<br>
+If `update_emitters` is `true` (default) this will also update all emitters in the system to the given position. If `false`, it will only update the default values, and therefore any emitters added afterward will create at the given position.<br>
+If `update_depth` is `true` (default) this will also update the depth of the particle system based on the depth formula found in `pizazz_config`.
+
+**Returns**: pizazz element (self) (struct, instance of `__pizazz_element`)
+
+>#### Example
+>```gml
+>pz_fire1 = create_pizazz(PzParticle.fire,5).move(torch1.x,torch1.y).stream();
+>```
+>The above example creates a new pizazz element with an emitter that uses the `PzParticle.fire` particle and an `emit default` of `5`, then moves that effect to the postition of a previously defined `torch1` location. The system then starts streaming particles at its stream default value of `5`.
+
+<br>
+
+[Return to Top](#top)
+<br>
+
+---
+
 
 ## To Be Updated...
 The following is the rest of the available Pizazz Methods, but not yet formatted like the rest of this wiki. 
