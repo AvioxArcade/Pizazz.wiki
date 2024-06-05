@@ -197,5 +197,7 @@ Hopefully it will be done before the Jam deadline, but it's perfectly usable as-
 
 
 
-[Return to Top](#top)
+
 ### Up Next: [Emitter Methods](https://github.com/AvioxArcade/Pizazz/wiki/Emitter-Methods)
+
+[Return to Top](#top)
