@@ -11,6 +11,8 @@ Methods that return the pizazz element or an emitter element can be chained toge
  - [.add_emitter(particle_key, [emit_default])](#[add_emitterparticle_keypemit_default](#add_emitterparticle_key-emit_default))
  - [.size(width, height, [ps_shape], [ps_distr], [resize_emitters])](https://github.com/AvioxArcade/Pizazz/wiki/Pizazz-Methods#sizewidthheightps_shapeps_distrresize_emitters)
  - [.move(x, y, [z], [update_emitters], [update_depth])](#movex-y-z-update_emitters-update_depth)
+ - [.line(x1, y1, x2, y2, [ps_distr], [resize_emitters])](#linex1-y1-x2-y2-ps_distr-resize_emitters)
+
  - ... [the rest of the methods](#To-Be-Updated) (not yet formatted)
 
 <br>
@@ -122,8 +124,10 @@ given width and height, and shape and distribution if provided.
 | `[update_depth]` | boolean | (optional) if this call should also update the depth of the particle system (default = `true`) |
 
 Sets the particle system's default position to the given values. <br>
-The optional `z` value is subtracted from the `y` to e.g. mimic height in a top-down 2D game.<br>
-If `update_emitters` is `true` (default) this will also update all emitters in the system to the given position. If `false`, it will only update the default values, and therefore any emitters added afterward will create at the given position.<br>
+The optional `z` value is subtracted from the `y` to e.g. mimic height in a top-down 2D game.
+
+If `update_emitters` is `true` (default) this will also update all emitters in the system to the given position. If it is `false`, it will not update any emitters and only set default values for any subsequent emitters added to this pizazz element.
+
 If `update_depth` is `true` (default) this will also update the depth of the particle system based on the depth formula found in `pizazz_config`.
 
 **Returns**: pizazz element (self) (struct, instance of `__pizazz_element`)
@@ -132,7 +136,43 @@ If `update_depth` is `true` (default) this will also update the depth of the par
 >```gml
 >pz_fire1 = create_pizazz(PzParticle.fire,5).move(torch1.x,torch1.y).stream();
 >```
->The above example creates a new pizazz element with an emitter that uses the `PzParticle.fire` particle and an `emit default` of `5`, then moves that effect to the postition of a previously defined `torch1` location. The system then starts streaming particles at its stream default value of `5`.
+>The above example creates a new pizazz element with an emitter that uses the `PzParticle.fire` particle and an `emit default` of `5`, then moves that effect to the position of a previously defined `torch1` location. The system then starts streaming particles at its stream default value of `5`.
+
+<br>
+
+[Return to Top](#top)
+<br>
+
+---
+<br>
+
+### ```.line(x1, y1, x2, y2, [ps_distr], [resize_emitters])```
+
+| Argument           | Type | Description |
+| --- | --- | --- |
+x1 | Real | The x coordinate of the start of the line.
+y1 | Real | The y coordinate of the start of the line.
+x2 | Real | The x coordinate of the end of the line.
+y2 | Real | The y coordinate of the end of the line.
+`[ps_distr]` | ps_distr_ constant | (optional) the distribution pattern of the emitter.
+`[resize_emitters]` | boolean | (optional) if this call should also update the size, shape, and location of all system emitters to this line (default = `true`) 
+
+Set the system default shape to `ps_shape_line` with a line travelling from `(x1,y1)`
+to `(x2,y2)`. Replaces need for `.size()` and `.move()`, since `ps_shape_line` uses emitter 
+regions differently.
+
+If `resize_emitters` is `true` (default), this will also update all emitters in this pizazz element to a line. If it is `false`, it will not update any emitters and only set default values for any subsequent emitters added to this pizazz element.
+
+**NOTE** - to later move the line, instead of using `.move()`, consider calling 
+`.line()` again or using `.offsets()` to shift the line.
+
+**Returns**: pizazz element (self) (struct, instance of `__pizazz_element`)
+
+>#### Example
+>```gml
+>pz_fire = create_pizazz(PzParticle.fire,10).line(x,y,x+50,y).stream();
+>```
+>The above example creates a new pizazz element with an emitter that uses the `PzParticle.fire` particle and an `emit default` of `10`, then updates the emitter to be a line with a start point of `(x,y)` and an end point of `(x+50,y)` The system then starts streaming particles at its stream default value of `10`.
 
 <br>
 
@@ -141,27 +181,10 @@ If `update_depth` is `true` (default) this will also update the depth of the par
 
 ---
 
-
 ## To Be Updated...
 The following is the rest of the available Pizazz Methods, but not yet formatted like the rest of this wiki. 
 Hopefully it will be done before the Jam deadline, but it's perfectly usable as-is.
 
-		
-	.move(x,y,[z],[update_emitters],[update_depth])		
-	
-		|	Set the default emitter location to the given x,y,[z]
-		|	if update_emitters is true (default), also updates all existing emitter locations to 
-		|	the given location.
-		|
-		|	If update_depth is true (default is set in config), also sets the particle system's depth 
-		|	based on the __pizazz_depth_formula macro found in pizazz_config. This default
-		|	can be changed with the macro __pizazz_option_autoUpdateDepth in pizazz_config or on
-		|   a per-pizazz element basis with .set_depth()
-		|
-		|	the optional z vaule is primarly intended to support top-down games that include height.
-		|	when provided, the z value is subtracted from the y value, but not considered when setting depth
-		|		
-		|	RETURNS - pizazz element (self)
 		
 	.line(x1,y1,x2,y2,[ps_distr], [resize_emitters])
 		
