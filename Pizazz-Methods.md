@@ -85,7 +85,7 @@ Hopefully it will be done before the Jam deadline, but it's perfectly usable as-
 		
 	.move(x,y,[z],[update_emitters],[update_depth])		
 	
-		|	Aet the default emitter location to the given x,y,[z]
+		|	Set the default emitter location to the given x,y,[z]
 		|	if update_emitters is true (default), also updates all existing emitter locations to 
 		|	the given location.
 		|
