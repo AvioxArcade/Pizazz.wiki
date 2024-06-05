@@ -3,7 +3,7 @@
 # Pizazz Methods
 
 >### Note from Dev
->This part of the documentation isn't yet complete. I'm hoping to finish it before the GameMaker Kitchen jam deadline. For now, just know all the emitter methods also exist as pizazz methods, but apply to all emitters in the element.
+>Most of this page still needs to be formatted, but should be usable as-is.
 
 The following methods can be called from the pizazz element. <br>
 Methods that return the pizazz element or an emitter element can be chained together, as shown in the examples in the [Quick Start Guide](https://github.com/AvioxArcade/Pizazz/wiki/Quick-Start-Guide).
@@ -78,5 +78,116 @@ given width and height, and shape and distribution if provided.
 
 ---
 
-## To Be Continued...
-This part of the documentation isn't yet complete. I'm hoping to finish it before the GameMaker Kitchen jam deadline. For now, just know all the emitter methods also exist as pizazz methods, but apply to all emitters in the element.
+## To Be Updated...
+The rest of this page isn't yet complete. I'm hoping to finish it before the GameMaker Kitchen jam deadline. For now, just know all the emitter methods also exist as pizazz methods, but apply to all emitters in the element.
+
+.move(x,y,[z],[update_emitters],[update_depth])		
+	
+		|	Aet the default emitter location to the given x,y,[z]
+		|	if update_emitters is true (default), also updates all existing emitter locations to 
+		|	the given location.
+		|
+		|	If update_depth is true (default is set in config), also sets the particle system's depth 
+		|	based on the __pizazz_depth_formula macro found in pizazz_config. This default
+		|	can be changed with the macro __pizazz_option_autoUpdateDepth in pizazz_config or on
+		|   a per-pizazz element basis with .set_depth()
+		|
+		|	the optional z vaule is primarly intended to support top-down games that include height.
+		|	when provided, the z value is subtracted from the y value, but not considered when setting depth
+		|		
+		|	RETURNS - pizazz element (self)
+		
+	.line(x1,y1,x2,y2,[ps_distr], [resize_emitters])
+		
+		|	set the default emitter shape to ps_distr_line with a line travelling from (x1,y1)
+		|	to (x2,y2). Replaces need for .size() and .move(), since ps_shape_line uses emitter 
+		|	regions differently.
+		|	if resize_emitters is true (default), this will also resize all existing emitters 
+		|	to the given parameters.
+		|
+		|	NOTE - to move the line, instead of using .move() to move the line, consider calling 
+		|	.line() again or using .offsets() to shift the line.
+		|
+		|	RETURNS - pizzaz element (self)
+		
+	.offsets([xOff],[yOff],[update_emitters])
+	
+		|	Offsets are an optional margin/offset that can be applied to an emitter so you can, 
+		|	e.g. move an emitter to a torch object's x,y location without having to add/subtract the
+		|	desired offset each time to line the emitter up with the sprite.
+		| 
+		|	Sets the default x offset and y offset of all emitters to the given values. 
+		|	If not provided, it leaves them as is. (To reset/remove offsets, set them to 0)
+		|	if update_emitters is true (default), also updates all existing emitter locations to factor 
+		|	in the given offsets.
+		|	
+		|	RETURNS - pizazz element (self)
+	
+	.set_depth(depth, [auto_update])
+		
+		|	Sets the particle system depth to a specific value. Useful when you don't want depth to be 
+		|	automatically updated by move() or based on y position (default behavior)
+		|	with auto_update, you can optionally turn on(true) or off(false) auto depth updating. If not
+		|	provided, it won't be changed.
+		|
+		|	RETURNS - pizazz element (self)
+	
+	.burst([amount])
+	
+		|	calls the burst() method of every emitter in this pizazz element.
+		|	if a fraction between 0 and 1 is passed, it will automatically convert to a negative number
+		|   (e.g. .5 => -2, .1 => -10,. etc)
+		|		
+		|	RETURNS - pizazz element (self)
+			
+	.stream([amount])
+	
+		|	calls the stream() method of every emitter in this pizazz element.
+		|	if a fraction between 0 and 1 is passed, it will automatically convert to a negative number
+		|   (e.g. .5 => -2, .1 => -10,. etc)
+		|		
+		|	RETURNS - pizazz element (self)
+
+	.pause_resume()
+	
+		|	calls the pause_resume() method of every emitter in this pizazz element.
+		|		
+		|	RETURNS - pizazz element (self)
+
+	.finish()
+	
+		|	stops all emitters and destroys the particle system once all 
+		|	particles are gone.
+		|	
+		|	RETURNS - pizazz element (self)
+		
+	.destroy()
+	
+		|	instantly destroys the particle system
+			
+	.get_emitter_ind(ind)
+	
+		|	returns the given emitter struct, if it exists, based on creation order (emitter 
+		|	0 would be the first one added to the struct). else returns keyword undefined.
+		|
+		|	RETURNS - emitter element OR undefined
+			
+	.get_part_emitter(PzParticle.p)
+	
+		|	returns the first emitter found with the given PzParticle.p, if it exists. 
+		|	Otherwise, ruturns keyword undefined.
+		|
+		|	RETURNS - emitter element OR undefined
+		
+	.set_origin([x],[y])
+		
+		|	Sets the particle system orgin relative to the room, like the built in function 
+		|   "part_system_position()"
+		|
+		|   This value is addative to any .move() calls, and may cause unexpected results.
+		|	To reset the origin, call without any arguments.
+		|
+		|	DEV NOTE - This function primarily exists to support importing Particle System Assets, 
+		|   and generally isn't recommended to be used. instead, consider using .offsets()
+		|		
+		|	RETURNS - pizazz element (self)
