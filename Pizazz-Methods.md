@@ -10,6 +10,7 @@ Methods that return the pizazz element or an emitter element can be chained toge
 
  - [.add_emitter(particle_key, [emit_default])](#[add_emitterparticle_keypemit_default](#add_emitterparticle_key-emit_default))
  - [.size(width, height, [ps_shape], [ps_distr], [resize_emitters])](https://github.com/AvioxArcade/Pizazz/wiki/Pizazz-Methods#sizewidthheightps_shapeps_distrresize_emitters)
+ - [The rest of the methods (not formatted)(#To-Be-Updated)
 
 <br>
 
