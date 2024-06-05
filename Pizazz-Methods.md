@@ -2,6 +2,9 @@
 
 # Pizazz Methods
 
+>### Note from Dev
+>This part of the documentation isn't yet complete. I'm hoping to finish it before the GameMaker Kitchen jam deadline. For now, just know all the emitter methods also exist as pizazz methods, but apply to all emitters in the element.
+
 The following methods can be called from the pizazz element. <br>
 Methods that return the pizazz element or an emitter element can be chained together, as shown in the examples in the [Quick Start Guide](https://github.com/AvioxArcade/Pizazz/wiki/Quick-Start-Guide).
 
