@@ -79,3 +79,4 @@ given width and height, and shape and distribution if provided.
 ---
 
 ## To Be Continued...
+This part of the documentation isn't yet complete. I'm hoping to finish it before the GameMaker Kitchen jam deadline. For now, just know all the emitter methods also exist as pizazz methods, but apply to all emitters in the element.
