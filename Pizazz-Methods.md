@@ -194,3 +194,8 @@ Hopefully it will be done before the Jam deadline, but it's perfectly usable as-
 		|   and generally isn't recommended to be used. instead, consider using .offsets()
 		|		
 		|	RETURNS - pizazz element (self)
+
+
+
+[Return to Top](#top)
+### Up Next: [Emitter Methods](https://github.com/AvioxArcade/Pizazz/wiki/Emitter-Methods)
