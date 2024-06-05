@@ -2,7 +2,7 @@
 
 # Pizazz Functions
 
-These functions can be used globally to set up and greate Pizazz Elements.
+These functions can be used globally to set up and create Pizazz Elements.
 
 
 ## Function List
