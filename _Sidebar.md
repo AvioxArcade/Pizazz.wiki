@@ -1,0 +1,5 @@
+* [Home](https://github.com/AvioxArcade/Pizazz/wiki)
+* [Quick Start Guide](https://github.com/AvioxArcade/Pizazz/wiki/Quick-Start-Guide)
+* [Functions](https://github.com/AvioxArcade/Pizazz/wiki/Functions)
+* [Pizazz Methods](https://github.com/AvioxArcade/Pizazz/wiki/Pizazz-Methods)
+* [Emitter Methods](https://github.com/AvioxArcade/Pizazz/wiki/Emitter-Methods)
