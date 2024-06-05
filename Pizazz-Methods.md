@@ -79,9 +79,11 @@ given width and height, and shape and distribution if provided.
 ---
 
 ## To Be Updated...
-The rest of this page isn't yet complete. I'm hoping to finish it before the GameMaker Kitchen jam deadline. For now, just know all the emitter methods also exist as pizazz methods, but apply to all emitters in the element.
+The following is the rest of the available Pizazz Methods, but not yet formatted like the rest of this wiki. 
+Hopefully it will be done before the Jam deadline, but it's perfectly usable as-is.
 
-.move(x,y,[z],[update_emitters],[update_depth])		
+		
+	.move(x,y,[z],[update_emitters],[update_depth])		
 	
 		|	Aet the default emitter location to the given x,y,[z]
 		|	if update_emitters is true (default), also updates all existing emitter locations to 
