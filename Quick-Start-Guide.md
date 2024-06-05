@@ -22,8 +22,23 @@ There are two scripts included in **Pizazz** that you can use for doing some set
  - `pizazz_config.gml` - stores configuration data you can tweak to your liking
  - `pizazz_particles.gml` - contains some optional example particles to get you started. (this script isn't required)
 
-In Pizazz, particles are created the traditional way, then stored using `pizazz_add_particle()`.
+For the quickest setup (but less flexibility), Pizzazz can simply with particle system assets using the built in [Particle System Editor](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Particle_Systems.htm).
+
+For example, if you build a visual particle system asset called `ps_fire`, you can create a pizazz element from that asset:
+```gml
+///traditional method
+fire_effect = part_system_create(ps_fire)
+
+///with pizazz
+pz_fire = create_pizazz(ps_fire).stream()
+```
+
+To use the full power of Pizazz, you can optionally create individual particle types using the traditional method, then store them in pizazz using `pizazz_add_particle()`
+
+
+Pizazz supports creating individual particles using the traditional method, and can be stored in the Pizazz system using `pizazz_add_particle()`.
 Here's an example of creating and storing a typical particle (as can be seen in `pizazz_particles`):
+
 
 ```gml
 //add fire particle
@@ -42,8 +57,12 @@ var p = part_type_create();
 
 pizazz_add_particle(p,PzParticle.fire);
 ```
-You can reference Pizazz particles using the included `PzParticle` enum found in `pizazz_config`, or use **strings** if preferred. <br><br>
-**NOTE** - You can also use [The Particle System Editor](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Particle_Systems.htm) to visually create your particle systems, then use the `create_pizazz()` function, passing in the asset name to import them as a **Pizazz Element**!
+You can reference Pizazz particles using the included `PzParticle` enum found in `pizazz_config`, or use **strings** if preferred.
+
+
+**NOTE** - You can design particle types using the Particle System Editor and use the **Copy GML to Clipboard** button in the editor to generate particle type code. Just strip out the `part_type_` section of code and add it to Pizazz as shown above.
+
+You are now ready to create a Pizazz element from the above particle type.
 
 [Return to Top](https://github.com/AvioxArcade/Pizazz/wiki/Quick-Start-Guide/)<br><br>
 
