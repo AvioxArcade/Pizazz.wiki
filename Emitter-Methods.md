@@ -133,7 +133,7 @@ If an argument is not provided, that offset is left unchanged.
 
 Until/unless the offsets are changed, any time the pizazz element or this emitter is moved, the emitter will be automatically be offset by the given amounts.
 
-To reset/remove an offset, set them to `0`.
+To reset/remove an offset, set it to `0`.
 
 **Returns**: emitter element (self)
 
