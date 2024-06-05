@@ -186,19 +186,6 @@ The following is the rest of the available Pizazz Methods, but not yet formatted
 Hopefully it will be done before the Jam deadline, but it's perfectly usable as-is.
 
 		
-	.line(x1,y1,x2,y2,[ps_distr], [resize_emitters])
-		
-		|	set the default emitter shape to ps_distr_line with a line travelling from (x1,y1)
-		|	to (x2,y2). Replaces need for .size() and .move(), since ps_shape_line uses emitter 
-		|	regions differently.
-		|	if resize_emitters is true (default), this will also resize all existing emitters 
-		|	to the given parameters.
-		|
-		|	NOTE - to move the line, instead of using .move() to move the line, consider calling 
-		|	.line() again or using .offsets() to shift the line.
-		|
-		|	RETURNS - pizzaz element (self)
-		
 	.offsets([xOff],[yOff],[update_emitters])
 	
 		|	Offsets are an optional margin/offset that can be applied to an emitter so you can, 
