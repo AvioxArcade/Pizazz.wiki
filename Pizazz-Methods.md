@@ -11,7 +11,8 @@ Methods that return the pizazz element or an emitter element can be chained toge
  - [.add_emitter(particle_key, [emit_default])](#[add_emitterparticle_keypemit_default](#add_emitterparticle_key-emit_default))
  - [.size(width, height, [ps_shape], [ps_distr], [resize_emitters])](https://github.com/AvioxArcade/Pizazz/wiki/Pizazz-Methods#sizewidthheightps_shapeps_distrresize_emitters)
  - [.move(x, y, [z], [update_emitters], [update_depth])](#movex-y-z-update_emitters-update_depth)
- - [.line(x1, y1, x2, y2, [ps_distr], [resize_emitters])](#linex1-y1-x2-y2-ps_distr-resize_emitters)
+ - [.line(x1, y1, x2, y2, [ps_distr], [update_emitters])](#linex1-y1-x2-y2-ps_distr-update_emitters)
+ - [.offsets(xOff, yOff, [update_emitters])](#offsetsxoff-yoff-update_emitters)
 
  - ... [the rest of the methods](#To-Be-Updated) (not yet formatted)
 
@@ -146,7 +147,7 @@ If `update_depth` is `true` (default) this will also update the depth of the par
 ---
 <br>
 
-### ```.line(x1, y1, x2, y2, [ps_distr], [resize_emitters])```
+### ```.line(x1, y1, x2, y2, [ps_distr], [update_emitters])```
 
 | Argument           | Type | Description |
 | --- | --- | --- |
@@ -155,13 +156,13 @@ y1 | Real | The y coordinate of the start of the line.
 x2 | Real | The x coordinate of the end of the line.
 y2 | Real | The y coordinate of the end of the line.
 `[ps_distr]` | ps_distr_ constant | (optional) the distribution pattern of the emitter.
-`[resize_emitters]` | boolean | (optional) if this call should also update the size, shape, and location of all system emitters to this line (default = `true`) 
+`[update_emitters]` | boolean | (optional) if this call should also update the size, shape, and location of all emitters in this system to this line (default = `true`) 
 
 Set the system default shape to `ps_shape_line` with a line travelling from `(x1,y1)`
 to `(x2,y2)`. Replaces need for `.size()` and `.move()`, since `ps_shape_line` uses emitter 
 regions differently.
 
-If `resize_emitters` is `true` (default), this will also update all emitters in this pizazz element to a line. If it is `false`, it will not update any emitters and only set default values for any subsequent emitters added to this pizazz element.
+If `update_emitters` is `true` (default), this will also update all emitters in this pizazz element to a line. If it is `false`, it will not update any emitters and only set default values for any subsequent emitters added to this pizazz element.
 
 **NOTE** - to later move the line, instead of using `.move()`, consider calling 
 `.line()` again or using `.offsets()` to shift the line.
@@ -180,24 +181,42 @@ If `resize_emitters` is `true` (default), this will also update all emitters in 
 <br>
 
 ---
+<br>
+
+### ```.offsets([xOff], [yOff], [update_emitters])```
+
+| Argument           | Type | Description |
+| --- | --- | --- |
+xOff | Real | The x offset to apply to the pizazz element.
+yOff | Real | The y offset to apply to the pizazz element.
+`[update_emitters]` | boolean | (optional) if this call should also update the offsets of all emitters in this system. (default = `true`).
+
+Sets the x offset and y offset of the emitter to the given values. <br>
+If an argument is not provided, that offset is left unchanged.
+
+If `update_emitters` is `true` (default), this will also update all emitters in this pizazz element to use the given offsets. If it is `false`, it will not update any emitters and only set default values for any subsequent emitters added to this pizazz element.
+
+
+**Returns**: pizazz element (self) (struct, instance of `__pizazz_element`)
+
+>#### Example
+>```gml
+>pz_smoke = create_pizazz(PzParticle.smoke).offsets(0,-10);
+>```
+>The above example creates a new pizazz element with an emitter that uses the `PzParticle.smoke` particle, then updates the emitter to have a y offset of -10. Until this offset is changed/removed, any time this system or its emitters are moved, it will subtract `10` from the provided y location.
+
+<br>
+
+[Return to Top](#top)
+<br>
+
+---
 
 ## To Be Updated...
 The following is the rest of the available Pizazz Methods, but not yet formatted like the rest of this wiki. 
 Hopefully it will be done before the Jam deadline, but it's perfectly usable as-is.
 
 		
-	.offsets([xOff],[yOff],[update_emitters])
-	
-		|	Offsets are an optional margin/offset that can be applied to an emitter so you can, 
-		|	e.g. move an emitter to a torch object's x,y location without having to add/subtract the
-		|	desired offset each time to line the emitter up with the sprite.
-		| 
-		|	Sets the default x offset and y offset of all emitters to the given values. 
-		|	If not provided, it leaves them as is. (To reset/remove offsets, set them to 0)
-		|	if update_emitters is true (default), also updates all existing emitter locations to factor 
-		|	in the given offsets.
-		|	
-		|	RETURNS - pizazz element (self)
 	
 	.set_depth(depth, [auto_update])
 		
