@@ -214,7 +214,6 @@ If `update_emitters` is `true` (default), this will also update all emitters in 
 
 ## To Be Updated...
 The following is the rest of the available Pizazz Methods, but not yet formatted like the rest of this wiki. 
-Hopefully it will be done before the Jam deadline, but it's perfectly usable as-is.
 
 		
 	
