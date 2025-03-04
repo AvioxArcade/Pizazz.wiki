@@ -12,7 +12,7 @@
 This Library is designed with the assumption you already understand and know how to use [Gamemaker's Particle Systems](https://manual.gamemaker.io/monthly/en/#t=The_Asset_Editors%2FParticle_Systems.htm).<br>
 The documentation is intended to be as beginner-friendly as possible, but if certain aspects of the Library don't make sense, it my help to read the related [GameMaker Documentation](https://manual.gamemaker.io/monthly/en/#t=GameMaker_Language%2FGML_Reference%2FDrawing%2FParticles%2FParticle_Systems%2FParticle_Systems.htm).
 
-Pizazz is built for **GameMaker Monthly** (2024.4.x) and will not work with **GameMaker LTS**
+Pizazz is built for **GameMaker Monthly** (2024.4.x and above) and will not work with **GameMaker LTS**
 
 ## Setup
 
